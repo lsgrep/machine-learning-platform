@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-03T06:00:17.855181+00:00",
+  "window": {
+    "since": "2026-12-02T06:00:17.855181+00:00",
+    "until": "2026-12-03T06:00:17.855181+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 5,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 2,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:YzqJqlXTp-E",
+      "source_id": "datatalksclub",
+      "source_name": "DataTalksClub",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "How Reliable Are AI Agents That Query Live Data - Edoardo Dusi",
+      "url": "https://www.youtube.com/watch?v=YzqJqlXTp-E",
+      "published_at": "2026-12-03T00:40:53+00:00",
+      "author": "DataTalksClub ⬛",
+      "summary": "Connect with DataTalks.Club:\n- Join the community - https://datatalks.club/slack.html\n- Subscribe to our Google calendar to have all our events in your calendar - https://calendar.google.com/calendar/r?cid=ZjhxaWRqbnEwamhzY3A4ODA5azFlZ2hzNjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ\n- Check other upcoming events - https://lu.ma/dtc-events\n- GitHub: https://github.com/DataTalksClub\n- LinkedIn - https://www.linkedin.com/company/datatalks-club/ \n- Twitter - https://twitter.com/DataTalksClub \n- Website - https://datatalks.club/ \n\nConnect with Alexey\n- Twitter - https://twitter.com/Al_Grigor \n- Linkedin - https://www.linkedin.com/in/agrigorev/ \n\nCheck our free online courses:\n- ML Engineering course - http://mlzoomcamp.com\n- Data Engineering course - https://github.com/DataTalksClub/data-engineering-zoomcamp\n- MLOps course - https://github.com/DataTalksClub/mlops-zoomcamp \n- LLM course - https://github.com/DataTalksClub/llm-zoomcamp \n- Open-source LLM course: https://github.com/DataTalksClub/open-source-llm-zoomcamp\n- AI Dev Tools course: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp\n\n👉🏼 Read about all our courses in one place - https://datatalks.club/blog/guide-to-free-online-courses-at-datatalks-club.html \n\n👋🏼 Support/inquiries\nIf you want to support our community, use this link - https://github.com/sponsors/alexeygrigorev \n\nIf you’re a company, reach us at alexey@datatalks.club",
+      "duration_seconds": null,
+      "tags": [
+        "zoomcamp",
+        "terraform",
+        "kestra",
+        "dbt",
+        "bigquery",
+        "spark",
+        "kafka",
+        "mlflow",
+        "rag",
+        "pgvector"
+      ],
+      "raw": {
+        "channel_id": "UCDvErgK0j5ur3aLgn6U-LqQ",
+        "video_id": "YzqJqlXTp-E",
+        "playlist_id": "UUDvErgK0j5ur3aLgn6U-LqQ"
+      }
+    },
+    {
+      "id": "yt:x24MmKFavNk",
+      "source_id": "brent_ozar",
+      "source_name": "Brent Ozar Unlimited",
+      "source_type": "youtube",
+      "category": "db_internals",
+      "tier": 2,
+      "title": "Failover Clusters",
+      "url": "https://www.youtube.com/watch?v=x24MmKFavNk",
+      "published_at": "2026-12-02T15:10:09+00:00",
+      "author": "Brent Ozar Unlimited",
+      "summary": "Black Friday sale! Learn database performance tuning from just $295! https://www.brentozar.com/classes/\n\n #sqlserver #sql #dba #database #azure #microsoft #tips #brentozar #pollgab #computerscience #computerconsulting #database #databaseadministrator #careergoals\n\n16:03 DataBarbieAdministrator: In your opinion, why is the Failover Cluster Instance feature so rarely used in SQL Server? What do you think about that technology?\nFailover Clusters",
+      "duration_seconds": null,
+      "tags": [
+        "execution-plans",
+        "index-tuning",
+        "performance"
+      ],
+      "raw": {
+        "channel_id": "UC5B27ZdPle33KaQqsisR3mQ",
+        "video_id": "x24MmKFavNk",
+        "playlist_id": "UU5B27ZdPle33KaQqsisR3mQ"
+      }
+    },
+    {
+      "id": "yt:5cEkn-yE3K0",
+      "source_id": "brent_ozar",
+      "source_name": "Brent Ozar Unlimited",
+      "source_type": "youtube",
+      "category": "db_internals",
+      "tier": 2,
+      "title": "Beyond the Plan",
+      "url": "https://www.youtube.com/watch?v=5cEkn-yE3K0",
+      "published_at": "2026-12-02T15:00:29+00:00",
+      "author": "Brent Ozar Unlimited",
+      "summary": "Black Friday sale! Learn database performance tuning from just $295! https://www.brentozar.com/classes/\n\n #sqlserver #sql #dba #database #azure #microsoft #tips #brentozar #pollgab #computerscience #computerconsulting #database #databaseadministrator #careergoals\n\n14:51 MyTeaGotCold: How frequently do you need to go beyond what is shown in an actual execution plan? The only such methods I know of are sys.dm_exec_session_wait_stats, Windows Performance Recorder, and Trace Flag 2363. I don't recall seeing them in Mastering Query Tuning but it has been a while.\nBeyond the Plan",
+      "duration_seconds": null,
+      "tags": [
+        "execution-plans",
+        "index-tuning",
+        "performance"
+      ],
+      "raw": {
+        "channel_id": "UC5B27ZdPle33KaQqsisR3mQ",
+        "video_id": "5cEkn-yE3K0",
+        "playlist_id": "UU5B27ZdPle33KaQqsisR3mQ"
+      }
+    },
+    {
+      "id": "yt:CsPI3SHDSNM",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Curating your Modeled Knowledge with Databricks Discover, Domains and Pages",
+      "url": "https://www.youtube.com/watch?v=CsPI3SHDSNM",
+      "published_at": "2026-12-02T11:22:48+00:00",
+      "author": "Advancing Analytics",
+      "summary": "Genie Ontology blends inferred knowledge with modeled knowledge, so when the inferred stuff gets it wrong, the answer is to add more modeled knowledge. But where does that modeled knowledge live in Databricks, and how do you curate it?\n\nSimon takes a quick dive into the oft-ignored Discover page in Databricks, now that Genie Ontology has gone GA. He argues that a well-curated Discover page is the backbone of a formal ontology, helping Genie One work out what a question means before it writes SQL.\n\nSimon creates a YouTube domain and a viewing statistics subdomain, writes a Page defining a \"viewer\" with the synonym \"watcher\", and explains how OntoRank rewards fresh, maintained definitions. He also covers curator and consumer permissions on Pages, why Pages shouldn't hold PII, and importing content from SharePoint and Confluence.\n\nThe key takeaway: Genie One can only interpret questions as well as the modeled knowledge you curate in the Discover page, so domains, subdomains and concise, up-to-date Pages are now a core data governance job.\n\nIn this video you'll learn:\n• How to use the Databricks Discover page to browse and curate domains, subdomains, certified assets and Pages\n• Create domains and subdomains with owners and markdown descriptions so Genie can filter out irrelevant assets\n• Write one Page per concept, with synonyms, to give Genie Ontology explicit modeled knowledge\n• Use thumbs-down feedback and OntoRank's preference for fresh definitions to decide which Pages to write or update\n• Plan context access separately from data access, keeping PII out of Pages\n\nChapters:\n00:00 Intro: Genie Ontology goes GA\n01:03 What is the Discover page in Databricks Unity Catalog?\n01:46 Why is Genie One harder than a text-to-SQL problem?\n03:30 What is modeled vs learned knowledge in Genie Ontology?\n05:37 Demo: touring the Discover page in Genie One and the workspace\n07:45 How do you create domains and subdomains in Databricks?\n10:50 How do you write a Page with definitions and synonyms?\n13:13 How should you structure domains, subdomains and Pages?\n14:37 How does OntoRank use feedback and fresh definitions?\n17:00 Who can see Pages? Context access vs data access\n20:12 Wrap-up: get started writing Pages\n\nFeaturing:\n• Simon Whiteley, CTO & Founder, Advancing Analytics\n\nTechnologies & concepts covered: Genie Ontology, Databricks Discover page, Genie One, Unity Catalog, Pages, Domains and subdomains, OntoRank, Modeled knowledge, Genie agents, Databricks\n\nResources:\n• Blog: https://www.advancinganalytics.co.uk/blog\n\n💬 How are you structuring domains and Pages in your Databricks Discover page, and are you managing who has context access separately from data access?\n\nAbout Advancing Analytics: Advancing Analytics is a leading Data and AI consultancy helping organisations unlock the full potential of their data through modern platforms, advanced analytics and artificial intelligence. As a strategic Databricks partner, we combine deep technical expertise with innovative accelerators to deliver scalable, production-ready solutions that drive measurable business value.\n\n#Databricks #GenieOntology #DataGovernance",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "CsPI3SHDSNM",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    },
+    {
+      "id": "yt:DbH_0GnH-X0",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "Two voice agents got stuck talking to each other and wouldn't stop",
+      "url": "https://www.youtube.com/watch?v=DbH_0GnH-X0",
+      "published_at": "2026-12-02T09:23:40+00:00",
+      "author": "AAIF Live",
+      "summary": null,
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "DbH_0GnH-X0",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    }
+  ]
+}
