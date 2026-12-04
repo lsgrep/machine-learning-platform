@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-04T14:10:20.333565+00:00",
+  "window": {
+    "since": "2026-12-03T14:10:20.333565+00:00",
+    "until": "2026-12-04T14:10:20.333565+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 3,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:hluZB0yT7q8",
+      "source_id": "codebasics",
+      "source_name": "Codebasics",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Never Let Your AI Agent Touch Production (Do This Instead)",
+      "url": "https://www.youtube.com/watch?v=hluZB0yT7q8",
+      "published_at": "2026-12-04T12:54:17+00:00",
+      "author": "codebasics",
+      "summary": "Would you let an AI agent touch your production database?\n\nDatabricks engineer Andre Landgraf plays our AI agent game. Six agents want access to production, four disasters need stopping, and he answers your questions from the community. Play along, pause before every answer, and post your score in the comments.\n\nPlay the game: https://resources.codebasics.io/ai-agent-prod\nTry Lakebase on Databricks Free Edition: https://bit.ly/4nK0NTN\nWatch next, the Lakebase fraud detection build: Coming Soon!\n\nMeet Andre Landgraf : https://www.linkedin.com/in/andre-landgraf/\n\nYou'll learn when to give agents access to production and when to keep a human in the loop, plus how branching, instant restore, scale-to-zero and synced tables prevent real disasters. Andre also shares how he actually hires engineers.\n\n#Databricks #AIAgents #Lakebase #DataEngineering #codebasics \n\n⭐️ Timestamps ⭐️\n\n00:00 An AI agent deleted a live production database\n01:04 Guess which AI model built this game\n01:56 Meet Andre: from Neon to Databricks Lakebase\n03:30 How the game works\n04:07 Level 1 | Ticket Tina: read customer orders?\n06:18 Level 1 | Schema Sam: change the live table at dinner rush?\n08:24 Level 1 | Cleanup Carl: delete old test data?\n10:24 Level 1 | Proto Peter: spin up a weekend database?\n11:42 Level 1 | Query Queen: pull 3 years of payments?\n14:07 Prompt tip: ask the agent before it acts\n14:46 Level 1 | Limit Larry: raise credit limits on its own?\n17:13 Level 2 | Disaster: AI agent deletes the production DB\n19:18 Level 2 | Disaster: Friday-evening migration breaks the app\n20:25 Level 2 | Disaster: forgotten test databases, rising bill\n21:56 Terms every data engineer must know + why learn Postgres\n23:14 Level 2 | Disaster: support agent quotes yesterday's balance\n25:06 Level 3 | Data engineering careers in the AI era + your first job\n27:46 Q: My company won't let us use AI on our data\n30:11 Q: AI writes code I can't read. How do I trust it?\n31:24 \"I trust my agents' code more than my own\"\n33:10 Q: Certification or a real project built with AI?\n34:50 How Andre hires people through Twitter (X)\n36:40 Final score: 160/160, Lakebase Legend\n37:05 Coming next: fraud-detection project with Lakebase\n38:00 How to try Lakebase for free\n\nDo you want to learn technology from me? Check https://codebasics.io/?utm_source=description&utm_medium=yt&utm_campaign=description&utm_id=description for my affordable video courses.\n\nNeed help building AI, data solutions? My company https://www.atliq.com/ can help. Click on the Contact button on that website.\n\n🎥 Codebasics Hindi channel: https://www.youtube.com/channel/UCTmFBhuhMibVoSfYom1uXEg\n\n#️⃣ Social Media #️⃣\n\n\n🧑‍🤝‍🧑 Discord for Community Support:  https://discord.gg/r42Kbuk\n🏫 Skool Community for Support & Networking - https://resources.codebasics.io/6J8mXg\n📸 Codebasics' Instagram: https://www.instagram.com/codebasicshub/\n📝 Codebasics' Linkedin :  https://www.linkedin.com/company/codebasics/\n📱 Dhaval's X handle : https://x.com/dpcodebasics\n\n------\n\n📝 Dhaval's Linkedin : https://www.linkedin.com/in/dhavalsays/\n📝 Hem's Linkedin: https://www.linkedin.com/in/hemvad/\n\n📽️ Hem's Instagram for daily tips: https://www.instagram.com/hemvadivel/\n📸 Dhaval's Personal Instagram: https://www.instagram.com/dhavalcodebasics\n\n🔗 Patreon: https://www.patreon.com/codebasics?fan_landing=true",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark",
+        "data-warehouse"
+      ],
+      "raw": {
+        "channel_id": "UCh9nVJoWXmFb7sLApWGcLPQ",
+        "video_id": "hluZB0yT7q8",
+        "playlist_id": "UUh9nVJoWXmFb7sLApWGcLPQ"
+      }
+    },
+    {
+      "id": "yt:UeEPRqlANpg",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "A Slightly Dumber Voice Agent Can Make Callers More Patient",
+      "url": "https://www.youtube.com/watch?v=UeEPRqlANpg",
+      "published_at": "2026-12-03T19:00:14+00:00",
+      "author": "AAIF Live",
+      "summary": "A phone call has no loading spinner. Callers hear every pause; they talk over the agent when it says too much, and they hang up the moment something feels off. Amanda Martin, Head of Developer Relations at Vapi (at the time of the interview), joins us to talk about what it takes to turn a voice agent that works in a demo into one that holds up with real callers.\n\nWe start with testing. Amanda explains why changing one line of a system prompt can change an agent's whole personality, and how simulations run ten or twenty full calls at once, each with its own caller personality and scenario, then score the results before anything reaches production. She also makes the case for running simulations in CI every time a new model comes out. From there, we compare the classic cascade of speech-to-text, LLM, and text-to-speech with new full-duplex speech-to-speech models like GPT-Live. These keep talking while a separate reasoner handles the tool calls, but they still hallucinate more, which is a problem in regulated industries like healthcare.\n\nThe second half is about conversation design. Amanda explains why our brains treat a voice bot like a person on the phone and assume something is wrong when it goes quiet. She covers why an agent should never read out twenty open slots, what it should do when a caller just says \"I'm hungry\", and why the caller, not the agent, should be the one to end the call. We also cover Squads for long calls, an agent-to-agent test call Amanda couldn't switch off, and why an agent that sounds a little less clever can make callers more patient.\n\nDemetrios Brinkmann: https://www.linkedin.com/in/dpbrinkm\nAmanda Martin: https://www.linkedin.com/in/amandamartin-dev\n\nTimestamps:\n[00:00] Cold open\n[01:00] Simulations vs evals\n[02:51] Simulations in your CI\n[04:22] Why voice is higher stakes\n[06:02] Slow callers and noisy rooms\n[06:58] Full-duplex speech-to-speech\n[09:09] A constellation of models\n[12:07] The agent with no off switch\n[15:22] Bring your own stack\n[18:23] Conversation design hacks\n[20:08] Why silence sounds broken\n[22:09] Conversation research as a skill\n[24:30] Less per turn\n[27:04] Nail the goodbye\n[28:25] Squads for long calls",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "UeEPRqlANpg",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:Y6wPzpM050c",
+      "source_id": "data_with_baara",
+      "source_name": "Data with Baara",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "OOP Real Data Engineering Use Cases (Visually Explained)",
+      "url": "https://www.youtube.com/watch?v=Y6wPzpM050c",
+      "published_at": "2026-12-03T14:12:34+00:00",
+      "author": "Data with Baraa",
+      "summary": "See how I use Python OOP as a data engineer: classes for connections, layers, logging and data quality.\n- *Python Full Package* https://www.datawithbaraa.com/course/the-ultimate-python-mastery\n- *Python Handbook* https://academy.datawithbaraa.com/l/digital_download/998313/the-python-handbook\n- *Free Python materials* https://www.datawithbaraa.com/wiki/python\n- *Full free Python course* https://youtu.be/Rq5gJVxz55Q\n- *Full Python OOP lesson* https://youtu.be/btO18OMIRJo\n\n━━━━━━━━━━━━━━━━━━━━\n\n*🏆 My Academy (recommended)*\n- *SQL* https://www.datawithbaraa.com/course/sql-full-course-for-beginners\n- *SQL Handbook* https://academy.datawithbaraa.com/l/digital_download/1087406/the-sql-handbook\n- *Tableau* https://www.datawithbaraa.com/course/tableau-ultimate-full-course-for-beginners\n\n*🎓 Udemy*\n- *SQL* https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/?referralCode=D20781228C2EB8B98339\n- *Python* https://www.udemy.com/course/the-complete-python-bootcamp-13hours-go-from-zero-to-hero/?referralCode=776491A4119FF8AF41CA\n- *Tableau* https://www.udemy.com/course/the-tableau-ultimate-course-from-zero-to-hero/?referralCode=6544726FDC491A6B25EC\n\n*💼 LinkedIn Learning*\n- *Databricks for Data Analysts* https://www.linkedin.com/learning/databricks-for-data-analysts\n- *Claude Code for Data Analysis* https://www.linkedin.com/learning/claude-code-for-data-analysis-build-repeatable-reliable-workflows\n\n📬 *Newsletter for data friends*\nhttps://www.blog.datawithbaraa.com\n\n*Get 25% OFF DataCamp - My favourite platform to learn Data engineering and AI engineering hands-on*\nhttps://datacamp.pxf.io/JkPbe2\n\n━━━━━━━━━━━━━━━━━━━━\n\n📖 *Table of Content*\n0:00 Connections\n0:58 Layers\n1:32 Logging\n1:56 Data Quality\n2:30 Data Modeling\n\n━━━━━━━━━━━━━━━━━━━━\n\n*CONNECT WITH ME*\n💬 Discord https://discord.gg/gsVJbMxKcA\n👨‍💻 LinkedIn https://www.linkedin.com/in/baraa-khatib-salkini/\n📸 Instagram https://www.instagram.com/datawithbaraa/\n🎥 TikTok https://www.tiktok.com/@datawithbaraa\n🧭 Notion Roadmaps https://www.notion.com/@datawithbaraa\n\nNote: some links above are affiliates. I may earn a small commission\nif you enroll. Thank you for supporting the channel.\n\n#python #oop #dataengineering #datawithbaraa",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark"
+      ],
+      "raw": {
+        "channel_id": "UC8_RSKwbU1OmZWNEoLV1tQg",
+        "video_id": "Y6wPzpM050c",
+        "playlist_id": "UU8_RSKwbU1OmZWNEoLV1tQg"
+      }
+    }
+  ]
+}
