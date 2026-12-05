@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-05T15:00:01.166056+00:00",
+  "window": {
+    "since": "2026-12-04T15:00:01.166056+00:00",
+    "until": "2026-12-05T15:00:01.166056+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 1,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:vpuOkeuCjhU",
+      "source_id": "codebasics",
+      "source_name": "Codebasics",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "How to Manage AI Agents in Production (Databricks Engineer Explains)",
+      "url": "https://www.youtube.com/watch?v=vpuOkeuCjhU",
+      "published_at": "2026-12-05T12:30:02+00:00",
+      "author": "codebasics",
+      "summary": "Would you let an AI agent touch your production database?\n\nDatabricks engineer Andre Landgraf plays our AI agent game. Six agents want access to production, four disasters need stopping, and he answers your questions from the community. Play along, pause before every answer, and post your score in the comments.\n\nPlay the game: https://resources.codebasics.io/ai-agent-prod\nTry Lakebase on Databricks Free Edition: https://bit.ly/4nK0NTN\nWatch next, the Lakebase fraud detection build: Coming Soon!\n\nMeet Andre Landgraf : https://www.linkedin.com/in/andre-landgraf/\n\nYou'll learn when to give agents access to production and when to keep a human in the loop, plus how branching, instant restore, scale-to-zero and synced tables prevent real disasters. Andre also shares how he actually hires engineers.\n\n#Databricks #AIAgents #Lakebase #DataEngineering #codebasics \n\n\n⭐️ Timestamps ⭐️\n\n00:00 An AI agent deleted a live production database\n01:16 Guess which AI model built this game\n02:10 Meet Andre: from Neon to Databricks Lakebase\n03:42 How the game works\n04:20 Level 1 | Ticket Tina: read customer orders?\n06:31 Level 1 | Schema Sam: change the live table at dinner rush?\n08:36 Level 1 | Cleanup Carl: delete old test data?\n10:37 Level 1 | Proto Peter: spin up a weekend database?\n11:54 Level 1 | Query Queen: pull 3 years of payments?\n14:19 Prompt tip: ask the agent before it acts\n14:58 Level 1 | Limit Larry: raise credit limits on its own?\n17:25 Level 2 | Disaster: AI agent deletes the production DB\n19:35 Level 2 | Disaster: Friday-evening migration breaks the app\n20:57 Level 2 | Disaster: forgotten test databases, rising bill\n22:15 Terms every data engineer must know + why learn Postgres\n23:31 Level 2 | Disaster: support agent quotes yesterday's balance\n25:40 Level 3 | Data engineering careers in the AI era + your first job\n28:00 Q: My company won't let us use AI on our data\n30:23 Q: AI writes code I can't read. How do I trust it?\n31:40 \"I trust my agents' code more than my own\"\n33:25 Q: Certification or a real project built with AI?\n35:02 How Andre hires people through Twitter (X)\n36:53 Final score: 160/160, Lakebase Legend\n37:17 Coming next: fraud-detection project with Lakebase\n38:20 How to try Lakebase for free\n \n\n\nDo you want to learn technology from me? Check https://codebasics.io/?utm_source=description&utm_medium=yt&utm_campaign=description&utm_id=description for my affordable video courses.\n\nNeed help building AI, data solutions? My company https://www.atliq.com/ can help. Click on the Contact button on that website.\n\n🎥 Codebasics Hindi channel: https://www.youtube.com/channel/UCTmFBhuhMibVoSfYom1uXEg\n\n#️⃣ Social Media #️⃣\n\n\n🧑‍🤝‍🧑 Discord for Community Support:  https://discord.gg/r42Kbuk\n🏫 Skool Community for Support & Networking - https://resources.codebasics.io/6J8mXg\n📸 Codebasics' Instagram: https://www.instagram.com/codebasicshub/\n📝 Codebasics' Linkedin :  https://www.linkedin.com/company/codebasics/\n📱 Dhaval's X handle : https://x.com/dpcodebasics\n\n------\n\n📝 Dhaval's Linkedin : https://www.linkedin.com/in/dhavalsays/\n📝 Hem's Linkedin: https://www.linkedin.com/in/hemvad/\n\n📽️ Hem's Instagram for daily tips: https://www.instagram.com/hemvadivel/\n📸 Dhaval's Personal Instagram: https://www.instagram.com/dhavalcodebasics\n\n🔗 Patreon: https://www.patreon.com/codebasics?fan_landing=true",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark",
+        "data-warehouse"
+      ],
+      "raw": {
+        "channel_id": "UCh9nVJoWXmFb7sLApWGcLPQ",
+        "video_id": "vpuOkeuCjhU",
+        "playlist_id": "UUh9nVJoWXmFb7sLApWGcLPQ"
+      }
+    }
+  ]
+}
