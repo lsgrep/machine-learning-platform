@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-07T18:05:40.345322+00:00",
+  "window": {
+    "since": "2026-12-06T18:05:40.345322+00:00",
+    "until": "2026-12-07T18:05:40.345322+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 2,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 2,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:hdLQwFkB6tg",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "A Smalltalk Idea That Could Change How We Debug Production",
+      "url": "https://www.youtube.com/watch?v=hdLQwFkB6tg",
+      "published_at": "2026-12-07T16:45:27+00:00",
+      "author": "AAIF Live",
+      "summary": "The industry calls them agent sandboxes. Laurentiu Ciobanu, Co-founder and CTO of boxd, calls them what they are: Linux computers. He has spent more than two years rebuilding the stack underneath them so they start, fork, and move faster than seems possible.\n\nWe start at the lowest level. boxd doesn't boot Linux anymore. It restores a VM that was booted and snapshotted earlier. That creates a strange problem: every clone wakes up with the same network identity and the same kernel randomness, so two machines could generate matching SSH keys. Laurentiu explains how a non-maskable interrupt prompts their custom guest kernel to reseed itself. He also covers a new syscall, import_cow_range, that forks a running VM with its memory about as fast as forking a process, and live migration over RDMA that moves a running machine to another host to patch kernel CVEs without dropping a connection.\n\nThen we move up the stack. A patched guest kernel notices when your app calls bind or listen and sets up the proxy before you open the URL. Claude Code, Codex, and OpenCode logins stay in sync across every machine. A Rust build that takes 30 minutes from scratch finishes in under three when CI forks a warm machine built that morning. Along the way: integrations and automations that run outside the VM, a composable runtime with plugins at every layer, shared data over NFS, copy-on-write storage you pay for once, why persistent disks beat immutable file systems for agents, and building fences instead of jails. We end with personal software that lives where it was built, and an idea borrowed from Smalltalk: fork production the instant it crashes and let an agent explore the live state.\n\nDemetrios Brinkmann: https://www.linkedin.com/in/dpbrinkm\nLarentiu Ciobanu: https://www.linkedin.com/in/laurentiu-ciobanu\n\nTimestamps:\n[0:00] Cold open\n[0:59] Not a sandbox, just a Linux computer\n[1:56] Skipping the Linux boot entirely\n[2:25] The kernel that reports your ports\n[3:03] Forking memory with a custom syscall\n[4:04] Giving every clone a fresh identity\n[5:19] Lazy TLS and Raft fast paths\n[7:04] Live migration with zero dropped connections\n[9:58] Synced logins and agents that fork themselves\n[13:37] Rust CI from 30 minutes to 3\n[15:25] Integrations and the lock-in hot take\n[18:06] Shared data and copy-on-write forks\n[21:47] Persistent disks and fences, not jails\n[24:53] Personal software that lives in a VM\n[28:19] Fork on crash Smalltalk style",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "hdLQwFkB6tg",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:Jk0djaG9ym4",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "What If Your Agent Trained on Its Own Mistakes Every Night?",
+      "url": "https://www.youtube.com/watch?v=Jk0djaG9ym4",
+      "published_at": "2026-12-06T20:10:56+00:00",
+      "author": "AAIF Live",
+      "summary": "Your Agent Trains While You Sleep\n\nLive from AGNTCon + MCPCon North America 2026 in San Jose 🎙️ What if your agent learned from every mistake it made today, while you slept? We sat down with Sam from the RL team at Nous Research to talk about AI that keeps getting better on its own.\n\n#AGNTCon #MCPCon #nousresearch #hermesagent #selfimprovingai #agenticaifoundation #podcast",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "Jk0djaG9ym4",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    }
+  ]
+}
