@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-08T17:30:48.598242+00:00",
+  "window": {
+    "since": "2026-12-07T17:30:48.598242+00:00",
+    "until": "2026-12-08T17:30:48.598242+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 4,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:FsJTkCBOEwE",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "2026 Wrap-up AAIF Coding Agents Lunch & Learn",
+      "url": "https://www.youtube.com/watch?v=FsJTkCBOEwE",
+      "published_at": "2026-12-08T16:20:36+00:00",
+      "author": "AAIF Live",
+      "summary": "The AAIF Community Coding Agents Lunch & Learn 2026 look back. A brief recap of a few memorable moments from the 30+ Coding Agents Lunch & Learn sessions this year.\n\nOur Coding Agents Lunch & Learn sessions are all about how developers are working with coding agents, and what are the tools, workflows, and ideas shaping the future of agent-assisted software development. These are casual, community-driven sessions where developers come together to share experiences, explore emerging trends, and discuss how coding agents are changing the way we build software.",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "FsJTkCBOEwE",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:bp6fwMwcCdU",
+      "source_id": "data_with_baara",
+      "source_name": "Data with Baara",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "The Data Movie 2 | Data & AI Literacy Explained Visually",
+      "url": "https://www.youtube.com/watch?v=bp6fwMwcCdU",
+      "published_at": "2026-12-08T13:02:42+00:00",
+      "author": "Data with Baraa",
+      "summary": "Learn data and AI literacy: understand the terms and buzzwords of the data world with my hand-drawn animated sketches.\n\n━━━━━━━━━━━━━━━━━━━━\n\n*🏆 My Academy (recommended)*\n- *SQL* https://www.datawithbaraa.com/course/sql-full-course-for-beginners\n- *SQL Handbook* https://academy.datawithbaraa.com/l/digital_download/1087406/the-sql-handbook\n- *Python* https://www.datawithbaraa.com/course/the-ultimate-python-mastery\n- *Python Handbook* https://academy.datawithbaraa.com/l/digital_download/998313/the-python-handbook\n- *Tableau* https://www.datawithbaraa.com/course/tableau-ultimate-full-course-for-beginners\n\n*🎓 Udemy*\n- *SQL* https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/?referralCode=D20781228C2EB8B98339\n- *Python* https://www.udemy.com/course/the-complete-python-bootcamp-13hours-go-from-zero-to-hero/?referralCode=776491A4119FF8AF41CA\n- *Tableau* https://www.udemy.com/course/the-tableau-ultimate-course-from-zero-to-hero/?referralCode=6544726FDC491A6B25EC\n\n*💼 LinkedIn Learning*\n- *Databricks for Data Analysts* https://www.linkedin.com/learning/databricks-for-data-analysts\n- *Claude Code for Data Analysis* https://www.linkedin.com/learning/claude-code-for-data-analysis-build-repeatable-reliable-workflows\n\n📬 *Newsletter for data friends*\nhttps://www.blog.datawithbaraa.com\n\n*Get 25% OFF DataCamp - My favourite platform to learn Data engineering and AI engineering hands-on*\nhttps://datacamp.pxf.io/JkPbe2\n\n━━━━━━━━━━━━━━━━━━━━\n\n📖 *Table of Content*\n0:00 Intro\n___🟡Skills & Tools___\n0:27 Business Intelligence\n7:04 Power BI\n20:58 SQL\n35:21 Python\n45:22 The Data Tools\n___🔴Data Platforms___\n1:11:24 DataFrame\n1:18:54 Pandas vs PySpark vs Polars\n1:24:38 Databricks\n1:38:47 Spark\n1:47:08 Data Platform\n1:51:51 Databricks vs Snowflake vs Fabric\n___🟠Data & AI Roles___\n2:03:08 The Data Team\n2:16:42 Data Engineering\n2:20:25 Data Science\n2:35:31 AI Engineering\n2:42:35 Forward Deployed Engineer\n2:43:22 AI Engineering for Data Engineers\n___🔵Data Concepts___\n2:48:13 Data Architecture\n2:54:25 Data Warehouse\n3:01:13 ETL\n3:04:57 ETL vs ELT\n3:08:12 Warehouse vs Lake vs Lakehouse\n3:27:38 Separation of Concerns\n3:29:24 Data Catalog\n3:30:33 Data Mesh\n3:35:59 Why Data Modeling\n3:45:22 Data Modeling\n3:50:47 Dimensions & Measures\n___🟣AI Concepts___\n3:53:23 LLM\n4:01:47 MCP\n4:05:42 AI Agents\n4:18:11 Thanks for watching\n\n━━━━━━━━━━━━━━━━━━━━\n\n*CONNECT WITH ME*\n💬 Discord https://discord.gg/gsVJbMxKcA\n👨‍💻 LinkedIn https://www.linkedin.com/in/baraa-khatib-salkini/\n📸 Instagram https://www.instagram.com/datawithbaraa/\n🎥 TikTok https://www.tiktok.com/@datawithbaraa\n🧭 Notion Roadmaps https://www.notion.com/@datawithbaraa\n\nNote: some links above are affiliates. I may earn a small commission\nif you enroll. Thank you for supporting the channel.\n\n#dataliteracy #ailiteracy #dataengineering #datawithbaraa",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark"
+      ],
+      "raw": {
+        "channel_id": "UC8_RSKwbU1OmZWNEoLV1tQg",
+        "video_id": "bp6fwMwcCdU",
+        "playlist_id": "UU8_RSKwbU1OmZWNEoLV1tQg"
+      }
+    },
+    {
+      "id": "yt:2BkUARkg85Q",
+      "source_id": "codebasics",
+      "source_name": "Codebasics",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "The Data Engineering Project That Gets You Hired | Databricks Lakebase, Lakehouse Tutorial",
+      "url": "https://www.youtube.com/watch?v=2BkUARkg85Q",
+      "published_at": "2026-12-08T12:41:27+00:00",
+      "author": "codebasics",
+      "summary": "This is a full Databricks lakebase and lakehouse tutorial. You will build a system (end to end data engineering project) that catches financial frauds before the money moves, using Databricks Lakebase, Lakehouse, MLFlow and Classical ML models.\n\nTry Lakebase on Databricks Free Edition: https://bit.ly/4nK0NTN\n\nYou will build an end-to-end project for an imaginary payments company, AtliqPay. It covers Lakebase (Postgres inside Databricks), a rule-based Fraud Guard that decides in about 1 millisecond, CDC into a Lakehouse, a medallion pipeline, a logistic regression fraud model tracked with MLflow, AI-written reasons in plain English, syncing results back to Lakebase, a Fraud Ops app, and a Genie space for your CFO.\n\nYou will learn:\n- How UPI fraud works: account takeover, phishing, mule accounts\n- OLTP vs OLAP and why nightly batch jobs are too slow for fraud\n- Lakebase: autoscaling, scale to zero, branching, compute\n- Change Data Capture (CDC) with watermarks\n- Bronze, silver and gold layers with a declarative ETL pipeline\n- Training and registering a logistic regression model with MLflow and Unity Catalog\n- Syncing Lakehouse tables back to Lakebase so the guard learns\n- Building a Fraud Ops app with Databricks Apps\n- Asking business questions with Databricks Genie\n\nResources: https://resources.codebasics.io/databricks-lakebase-yt\n\n⭐️ Timestamps ⭐️\n\n00:00 Intro: what we're building\n00:53 The ₹1.74 crore Fino Payments Bank fraud & how UPI scams work\n03:01 Why nightly batch jobs catch fraud too late\n04:34 Project overview: real-time fraud detection for AtliQ Pay\n07:25 OLTP vs OLAP basics\n09:26 What is Lakebase? Postgres inside Databricks + CDC\n10:18 Lakebase vs Lakehouse: the guard & detective analogy\n12:33 Architecture walkthrough\n15:25 Fraud Ops app preview\n16:45 Meet Harun + the step-by-step build plan\n19:01 Lakebase features: autoscaling, branching, scale to zero\n22:32 Lakebase terms: project, branch, compute, database\n23:54 Create a Lakebase project (Databricks Free Edition)\n27:12 Import the project code into your workspace\n29:44 Lakebase schemas: public, sim, risk, serving\n31:10 Create Lakebase tables & fraud functions\n37:18 Load mock UPI data with the simulator\n40:20 Fraud Guard: the payment rules checklist\n42:52 Test the Fraud Guard with real scenarios\n47:10 Change Data Capture (CDC) explained\n51:07 Register Lakebase in Unity Catalog\n54:26 Run CDC into bronze tables\n55:59 Whiteboard recap: what we built so far\n58:44 Why CDC matters + the medallion plan\n1:01:18 Build the declarative pipeline (bronze → silver → gold)\n1:08:55 How a fraud model learns: features\n1:11:27 Train a logistic regression model with MLflow\n1:17:26 Score every payment with the champion model\n1:21:30 AI-written fraud reasons in plain English\n1:24:38 Whiteboard recap: Lakehouse → model\n1:27:17 Sync risk tables back to Lakebase\n1:32:29 Demo: mule-account payment before vs after sync\n1:36:20 Build & deploy the Fraud Ops app\n1:40:44 Fraud Ops app tour: dashboard, rules, review queue\n1:46:50 Genie: ask fraud questions in plain English\n1:49:54 Full project recap\n1:51:47 Get the code + wrap-up\n\n\nDo you want to learn technology from me? Check https://codebasics.io/?utm_source=description&utm_medium=yt&utm_campaign=description&utm_id=description for my affordable video courses.\n\nNeed help building AI, data solutions? My company https://www.atliq.com/ can help. Click on the Contact button on that website.\n\n🎥 Codebasics Hindi channel: https://www.youtube.com/channel/UCTmFBhuhMibVoSfYom1uXEg\n\n#️⃣ Social Media #️⃣\n\n\n🧑‍🤝‍🧑 Discord for Community Support:  https://discord.gg/r42Kbuk\n🏫 Skool Community for Support & Networking - https://resources.codebasics.io/6J8mXg\n📸 Codebasics' Instagram: https://www.instagram.com/codebasicshub/\n📝 Codebasics' Linkedin :  https://www.linkedin.com/company/codebasics/\n📱 Dhaval's X handle : https://x.com/dpcodebasics\n\n------\n\n📝 Dhaval's Linkedin : https://www.linkedin.com/in/dhavalsays/\n📝 Hem's Linkedin: https://www.linkedin.com/in/hemvad/\n\n📽️ Hem's Instagram for daily tips: https://www.instagram.com/hemvadivel/\n📸 Dhaval's Personal Instagram: https://www.instagram.com/dhavalcodebasics\n\n🔗 Patreon: https://www.patreon.com/codebasics?fan_landing=true",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark",
+        "data-warehouse"
+      ],
+      "raw": {
+        "channel_id": "UCh9nVJoWXmFb7sLApWGcLPQ",
+        "video_id": "2BkUARkg85Q",
+        "playlist_id": "UUh9nVJoWXmFb7sLApWGcLPQ"
+      }
+    },
+    {
+      "id": "yt:576mGmJgtIs",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Databricks AI Explained: Genie, Agent Bricks, Unity Catalog & More",
+      "url": "https://www.youtube.com/watch?v=576mGmJgtIs",
+      "published_at": "2026-12-08T10:39:03+00:00",
+      "author": "Advancing Analytics",
+      "summary": "There are a lot of AI tools in Databricks. Genie, Agent Bricks, Unity Catalog, Unity Gateway, and that's before you get into everything else. So what does each one actually do, and how do they all fit together?\n\nIn this video, Gavi is joined by Sepi from Databricks to make sense of the Databricks AI ecosystem in 10 minutes.\n\nThey break down the different layers of the Databricks AI stack, from tools that let business users interact with data using natural language to the platforms developers use to build, deploy and govern AI agents.\n\nWhat you'll learn:\n\n- Databricks Genie: How business users can ask questions about their data using natural language.\n- Agent Bricks 2.0: How Databricks is evolving its approach to building and deploying AI agents.\n- Unity Catalog vs Unity Gateway: The different roles of data governance and AI governance.\n- Genie Ontology: How structured and unstructured information provides context for AI agents.\n- Omnigent: How developers can work across different coding agents and frameworks.\n- Lakeflow, Lakebase and AI Search: The data infrastructure supporting agentic AI applications.\n- MLflow: Its role in tracking and managing AI development.\n\nWhether you're a data engineer, AI developer or simply trying to understand which Databricks tools you should be using, this conversation gives you a clearer picture of how the different pieces connect.\n\nGot a Databricks feature you'd like us to explore in more detail? Let us know in the comments. We might cover it in a future episode.\n\nChapters:\n00:00 Making sense of Databricks AI tools\n01:29 Databricks Genie and AI tools for business users\n02:51 Agent Bricks 2.0: Building AI agents\n04:35 Omnigent and custom AI agents\n05:37 Unity Catalog vs Unity Gateway\n06:05 Genie Ontology: Giving AI agents context\n06:51 Lakeflow, Lakebase and AI Search\n07:37 How the Databricks AI stack works together\n08:57 Sepi's favourite feature\n09:56 What's next for Agent Bricks?\n\n🔗 Explore more from Advancing Analytics: https://www.advancinganalytics.co.uk/\n\nSubscribe for more conversations about Databricks, data engineering, AI and the technologies shaping modern data platforms.\n\n#Databricks #AgenticAI #DataEngineering",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "576mGmJgtIs",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    }
+  ]
+}
