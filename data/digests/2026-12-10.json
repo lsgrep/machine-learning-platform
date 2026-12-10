@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-10T21:45:48.188664+00:00",
+  "window": {
+    "since": "2026-12-09T21:45:48.188664+00:00",
+    "until": "2026-12-10T21:45:48.188664+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 6,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 3,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:w9zX70KcWOk",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "An API gateway alone does not make you zero trust.",
+      "url": "https://www.youtube.com/watch?v=w9zX70KcWOk",
+      "published_at": "2026-12-10T17:30:49+00:00",
+      "author": "AAIF Live",
+      "summary": "An API gateway alone does not make you zero trust.\n\nLive from AGNTCon + MCPCon Europe in Amsterdam, Christian Posta from Solo.io tells Demetrios (MLOps Community) that basic security would have stopped a decent number of the breaches in the news. Zero trust means verifying and authenticating every request that comes in. Many teams skip that: they put an API gateway in front and call it zero trust.\n#zerotrust #apisecurity #cybersecurity #aiagents #agenticaifoundation #podcast",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "w9zX70KcWOk",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:QIqSjHO9-no",
+      "source_id": "brent_ozar",
+      "source_name": "Brent Ozar Unlimited",
+      "source_type": "youtube",
+      "category": "db_internals",
+      "tier": 2,
+      "title": "PostgreSQL on Azure",
+      "url": "https://www.youtube.com/watch?v=QIqSjHO9-no",
+      "published_at": "2026-12-10T10:33:26+00:00",
+      "author": "Brent Ozar Unlimited",
+      "summary": "Black Friday sale! Learn database performance tuning from just $295! https://www.brentozar.com/classes/\n\n #sqlserver #sql #dba #database #azure #microsoft #tips #brentozar #pollgab #computerscience #computerconsulting #database #databaseadministrator #careergoals\n\n10:48 database: As a large enterprise, we are looking to slowly migrate towards PostgreSQL (e.g. Strangler Pattern) and away from SQL Server. Is PostgreSQL on Azure still a \"meme\" product compared to Aurora? What is your personal experience and what should we consider going into our research?\nPostgreSQL on Azure",
+      "duration_seconds": null,
+      "tags": [
+        "execution-plans",
+        "index-tuning",
+        "performance"
+      ],
+      "raw": {
+        "channel_id": "UC5B27ZdPle33KaQqsisR3mQ",
+        "video_id": "QIqSjHO9-no",
+        "playlist_id": "UU5B27ZdPle33KaQqsisR3mQ"
+      }
+    },
+    {
+      "id": "yt:ypRglFc1f0M",
+      "source_id": "brent_ozar",
+      "source_name": "Brent Ozar Unlimited",
+      "source_type": "youtube",
+      "category": "db_internals",
+      "tier": 2,
+      "title": "Replacing SSIS",
+      "url": "https://www.youtube.com/watch?v=ypRglFc1f0M",
+      "published_at": "2026-12-10T10:26:22+00:00",
+      "author": "Brent Ozar Unlimited",
+      "summary": "Black Friday sale! Learn database performance tuning from just $295! https://www.brentozar.com/classes/\n\n #sqlserver #sql #dba #database #azure #microsoft #tips #brentozar #pollgab #computerscience #computerconsulting #database #databaseadministrator #careergoals\n\n08:48 flyboy91901: With SQL Server 2025 Microsoft has mentioned this is the last version with SSIS.  What is the direction one should look at for ETLs for on-prem use? MSFT response is unclear.\nReplacing SSIS",
+      "duration_seconds": null,
+      "tags": [
+        "execution-plans",
+        "index-tuning",
+        "performance"
+      ],
+      "raw": {
+        "channel_id": "UC5B27ZdPle33KaQqsisR3mQ",
+        "video_id": "ypRglFc1f0M",
+        "playlist_id": "UU5B27ZdPle33KaQqsisR3mQ"
+      }
+    },
+    {
+      "id": "yt:2HegxGJA2TE",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Microsoft Ignite, AI Ontologies & New AI Models | AI Newsround - November 2026",
+      "url": "https://www.youtube.com/watch?v=2HegxGJA2TE",
+      "published_at": "2026-12-10T10:25:20+00:00",
+      "author": "Advancing Analytics",
+      "summary": "A whole new family of Microsoft IQs. Ontologies, suddenly cool again. And a new flagship model roughly every week, if Databricks' new AI Index is anything to go by.\n \nIn this month's AI Newsround, we're breaking down some of the biggest AI updates from November, starting with Microsoft Ignite. With so much announced, we caught up with our very own Microsoft correspondent, Gilad, to go through the highlights. They range from Microsoft IQ and the new Work, Fabric, Foundry and Web IQs to what's new for building agents in Foundry.\n \nThen we look at why ontologies are cool again. An agent is only as good as the context it's given, and an ontology gives it a shared map of what your business actually means. This month, NVIDIA open-sourced Auto Ontology, which drafts an ontology from your existing schemas, metadata and query history and serves it to any agent over MCP. AWS Context also went generally available at re:Invent, and Databricks' Genie Ontology went GA too.\n \nTo finish, we do a whistle-stop Model Mania. It covers Claude, OpenAI, Qwen, and Z.ai's new Loop Transformer! From Google there's the System One-style Gemini Decision 1, Gemini 4 Neon, and Gemini 4 Argon's early exit from the Gemini app. Then there's Amazon Ergo, a 1.1-trillion-parameter open-weight model that was too big to leave until next month. We round it all off with the Databricks AI Index itself.\n\nHere's what we cover:\n\n🔹 Microsoft Ignite 2026: What Microsoft Foundry, AI agents on AKS, Decision 1.1 and Microsoft IQ mean for enterprise AI.\n\n🔹 The return of ontologies: Why business context is becoming essential for agentic AI, and how NVIDIA Auto Ontology, AWS context graphs and Databricks Genie are approaching the challenge.\n\n🔹 New AI models: The latest developments in large language models (LLMs), reasoning models and decision models, including releases from OpenAI, Anthropic, Google and Amazon.\n\n🔹 Databricks AI Index: A look at the new resource for tracking AI model performance, adoption and emerging trends.\n\nFrom getting AI agents into production to choosing the right models for the job, there's plenty to unpack.\n\nWhich AI announcement caught your attention this month? Let us know in the comments.\n\nSubscribe to Advancing Analytics for more AI news, Databricks updates, technical deep dives and practical discussions about data and AI.\n\nChapters\n\n00:00 Introduction\n00:31 Microsoft Ignite 2026 highlights\n01:05 Microsoft Ignite deep dive with Gilad\n03:45 Microsoft Foundry and AI agents on AKS\n05:58 Microsoft Decision 1.1\n09:19 Microsoft IQ and enterprise intelligence\n12:11 Work IQ, Fabric IQ, Foundry IQ and Web IQ\n14:55 Why ontologies are making a comeback\n15:39 NVIDIA Auto Ontology\n16:45 AWS context graphs\n17:39 Databricks Genie Ontology\n18:14 Latest AI model releases\n22:37 Databricks AI Index\n23:36 Final thoughts and what's next\n\n#ArtificialIntelligence #AINews #MicrosoftIgnite #AgenticAI #Databricks",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "2HegxGJA2TE",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    },
+    {
+      "id": "yt:JISzy-XqMqo",
+      "source_id": "brent_ozar",
+      "source_name": "Brent Ozar Unlimited",
+      "source_type": "youtube",
+      "category": "db_internals",
+      "tier": 2,
+      "title": "What to Learn",
+      "url": "https://www.youtube.com/watch?v=JISzy-XqMqo",
+      "published_at": "2026-12-10T10:17:21+00:00",
+      "author": "Brent Ozar Unlimited",
+      "summary": "Black Friday sale! Learn database performance tuning from just $295! https://www.brentozar.com/classes/\n\n #sqlserver #sql #dba #database #azure #microsoft #tips #brentozar #pollgab #computerscience #computerconsulting #database #databaseadministrator #careergoals\n\n06:51 Stewpeas: Hi Brent, I'm mid twenties and 3 years into my DBA journey. I love my job and geek out over SQL Server internals and performance tuning. I'm terrified that in 5-10 years there will be no need for a DBA other than a feeling of safety for HA/DR. Any advice about what to learn next?\nWhat to Learn",
+      "duration_seconds": null,
+      "tags": [
+        "execution-plans",
+        "index-tuning",
+        "performance"
+      ],
+      "raw": {
+        "channel_id": "UC5B27ZdPle33KaQqsisR3mQ",
+        "video_id": "JISzy-XqMqo",
+        "playlist_id": "UU5B27ZdPle33KaQqsisR3mQ"
+      }
+    },
+    {
+      "id": "yt:bhue-n3bkwk",
+      "source_id": "datatalksclub",
+      "source_name": "DataTalksClub",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Production AI Agents for Generative Media: Live Q&A",
+      "url": "https://www.youtube.com/watch?v=bhue-n3bkwk",
+      "published_at": "2026-12-10T06:36:00+00:00",
+      "author": "DataTalksClub ⬛",
+      "summary": "In this course Q&A, Alexey Grigorev and Mikhail Rozhkov explain how the course moves from building media agents to scaling and evaluating them. They discuss choosing a capstone project, Nebius credits, and running the Module 2 setup on Windows.\n\nTimecodes:\n0:00 Course site and opening\n1:08 Homework 2 and the submission form\n5:20 What to do if Nebius promo credits are missing\n6:22 How Modules 2 to 4 build toward production\n9:27 Finding a use case for a media agent\n12:28 Capstone project ideas and evaluation criteria\n13:53 Prompts and judge feedback loops\n16:10 Homework scores and additional Nebius credits\n18:22 Improving character consistency\n20:35 How much control to give coding agents\n23:48 What you need to understand about AI-generated code\n27:32 Checking homework submissions after the site move\n29:24 Troubleshooting a slow endpoint start\n30:53 Nebius Token Factory and AI Cloud credits\n40:45 Running Module 2 on Windows\n45:12 Moving notebook code toward production\n\nCourse platform: https://datatalks.club/courses/production-ai-agents-generative-media\nCourse repository: https://github.com/DataTalksClub/production-ai-agents-for-media-generation\nCourse Q&A: https://qna.dtcdev.click/r/production-ai-agents-for-generative-media\nMikhail Rozhkov: https://datatalks.club/people/mikhailrozhkov.html\nMikhail on GitHub: https://github.com/mnrozhkov\n\nConnect with DataTalks.Club:\n- Join the community - https://datatalks.club/slack.html\n- Subscribe to our Google calendar to have all our events in your calendar - https://calendar.google.com/calendar/r?cid=ZjhxaWRqbnEwamhzY3A4ODA5azFlZ2hzNjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ\n- Check other upcoming events - https://lu.ma/dtc-events\n- GitHub: https://github.com/DataTalksClub\n- LinkedIn - https://www.linkedin.com/company/datatalks-club/ \n- Twitter - https://twitter.com/DataTalksClub \n- Website - https://datatalks.club/ \n\nConnect with Alexey\n- Twitter - https://twitter.com/Al_Grigor \n- Linkedin - https://www.linkedin.com/in/agrigorev/ \n\nCheck our free online courses:\n- ML Engineering course - http://mlzoomcamp.com\n- Data Engineering course - https://github.com/DataTalksClub/data-engineering-zoomcamp\n- MLOps course - https://github.com/DataTalksClub/mlops-zoomcamp \n- LLM course - https://github.com/DataTalksClub/llm-zoomcamp \n- Open-source LLM course: https://github.com/DataTalksClub/open-source-llm-zoomcamp\n- AI Dev Tools course: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp\n\n👉🏼 Read about all our courses in one place - https://datatalks.club/blog/guide-to-free-online-courses-at-datatalks-club.html \n\n👋🏼 Support/inquiries\nIf you want to support our community, use this link - https://github.com/sponsors/alexeygrigorev \n\nIf you’re a company, reach us at alexey@datatalks.club",
+      "duration_seconds": null,
+      "tags": [
+        "zoomcamp",
+        "terraform",
+        "kestra",
+        "dbt",
+        "bigquery",
+        "spark",
+        "kafka",
+        "mlflow",
+        "rag",
+        "pgvector"
+      ],
+      "raw": {
+        "channel_id": "UCDvErgK0j5ur3aLgn6U-LqQ",
+        "video_id": "bhue-n3bkwk",
+        "playlist_id": "UUDvErgK0j5ur3aLgn6U-LqQ"
+      }
+    }
+  ]
+}
