@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-11T22:43:53.265866+00:00",
+  "window": {
+    "since": "2026-12-10T22:43:53.265866+00:00",
+    "until": "2026-12-11T22:43:53.265866+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 2,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 2,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:WuEq2YHjbec",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "Did Anthropic Just Break Post-Quantum Encryption?",
+      "url": "https://www.youtube.com/watch?v=WuEq2YHjbec",
+      "published_at": "2026-12-11T17:00:13+00:00",
+      "author": "AAIF Live",
+      "summary": "Some AI researchers think letting models dream is the best way for them to form memories. Others think it’s a complete waste of time. Meanwhile, researchers are building models that decide what to forget, generate entire passages of text without predicting one token at a time, and take first-author credit on scientific papers.\n\nIn this episode of Debug Mode, the hosts work through some of the most interesting research heading into NeurIPS. You’ll hear why testing every new model might be a waste of engineering time, why companies are offering to buy the MLOps Community’s internal data, and whether we’ve been confusing the quality of an AI’s output with intelligence all along. From there, the conversation turns to AI solving mathematical problems, what Anthropic actually discovered about post-quantum encryption, and how much weight to give research announcements from companies with billions of dollars riding on the results.\n\nBe honest, when a new AI model drops, do you run your evals straight away or stick with what’s already working? Tell us in the comments, and subscribe for the next episode.\n\nTimestamps:\n\n[00:00] Intro\n[00:51] AI takes over KubeCon\n[02:01] Everyone wants to cut AI costs\n[05:19] Self-hosting vs. frontier models\n[05:52] Stop chasing every new model\n[08:44] Can skills work across Claude and Codex?\n[10:00] Preparing for NeurIPS\n[12:53] Diffusion models for text generation\n[16:53] Can AI write more like humans?\n[18:52] Looped transformers and smaller models\n[21:45] The illusion of AI intelligence\n[24:16] The shift from pre-training to post-training\n[26:41] Who wants to buy your company data?\n[28:52] The reinforcement learning gold rush\n[29:41] AI that manages its own context\n[30:56] Should AI models dream?\n[34:52] AI as the lead research author\n[35:58] The industrialisation of mathematics\n[37:25] What AI breakthroughs mean for encryption\n[40:57] Lattice-based cryptography explained\n[43:08] What Anthropic actually discovered\n[46:29] The push for post-quantum migration\n[47:55] Can we trust corporate AI research?\n[51:03] Familiar cyberattacks at AI scale",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "WuEq2YHjbec",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:jPaj_hBJF6c",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "Don't Let Claude Design Your MCP",
+      "url": "https://www.youtube.com/watch?v=jPaj_hBJF6c",
+      "published_at": "2026-12-11T16:22:27+00:00",
+      "author": "AAIF Live",
+      "summary": "Live from AGNTCon + MCPCon Europe in Amsterdam 🎙️\nGiving your agent every tool you've got? Thierry Damiba from Arcade tells Demetrios Brinkmann why five could be enough, and why you shouldn't just ask Claude to turn your API into an MCP server.\n\n#AGNTCon #MCPCon #arcade #mcp #aiagents #agenticaifoundation #podcast",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "jPaj_hBJF6c",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    }
+  ]
+}
