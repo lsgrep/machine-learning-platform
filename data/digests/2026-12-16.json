@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T01:48:08.917448+00:00",
+  "generated_at": "2026-12-16T16:34:57.150306+00:00",
   "window": {
-    "since": "2026-12-15T01:48:08.917448+00:00",
-    "until": "2026-12-16T01:48:08.917448+00:00",
+    "since": "2026-12-15T16:34:57.150306+00:00",
+    "until": "2026-12-16T16:34:57.150306+00:00",
     "spec": "24h"
   },
   "source_count": 34,
-  "item_count": 6,
+  "item_count": 4,
   "categories": [
     {
       "id": "mlops_feature_stores",
@@ -72,7 +72,7 @@
     },
     {
       "source_id": "advancing_analytics",
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "source_id": "datatalksclub",
-      "items": 2,
+      "items": 1,
       "error": null
     },
     {
@@ -274,7 +274,7 @@
       "url": "https://www.youtube.com/watch?v=KfsqhHB76fg",
       "published_at": "2026-12-15T17:36:11+00:00",
       "author": "Seattle Data Guy",
-      "summary": "I left Facebook half a decade ago to start consulting in the data infrastructure space.\n\nThose five years started around what was likely the peak of the modern data stack and its eventual tapering off. Now we’ve somehow found ourselves in the Claude Code era (or whatever people will end up calling it in the future).\n\nWhen ChatGPT first came out, I recall trying it. I also poked at Microsoft Copilot and found it amusing as it auto-completed my code.\n\nThen Claude Code came along, and I think that’s when I really started noticing the shift. LLMs went from tools people experimented with to tools teams were relying on every day.\n\nI was getting emails that were two to three paragraphs long from people I was more accustomed to getting 2-3 sentences.\n\nNow we are staring down Claude Dashboards and whatever is coming in 2027. And it’s hard not to wonder what all of this means for data teams.\n\nWhat is the role of a data team in this true modern era? The modern data stack was “disruptive” -ish, but at the end of the day, we were still building pipelines, modeling data, and creating dashboards. Now we’re looking at tools that could fundamentally change how much of that work gets done.\n\nSo what does data team work look like in 2027?\n\nIf you enjoyed this video, check out some of my other top videos.\n\nCommon Data Pipeline Patterns You’ll See in the Real World - Types Of Data Pipelines You'll Build\nhttps://youtu.be/htAipJ6yYFs\n\nWhat Is BigQuery - Breaking Down What BigQuery Is And Diving Into A Hands On Walkthrough\nhttps://youtu.be/pud-vuNE15g\n\nIf you're looking for help ingesting your data in batch or real time, then you need to check out Estuary - https://bit.ly/4eQC3oQ\n\n\nIf you'd like to read up on my updates about the data field, then you can sign up for our newsletter here.\n\nhttps://seattledataguy.substack.com/​​\n\nOr check out my blog\nhttps://www.theseattledataguy.com/\n\nAnd if you want to support the channel, then you can become a paid member of my newsletter\nhttps://seattledataguy.substack.com/subscribe\n\n\nTags: Data engineering projects, Data engineer project ideas, data project sources, data analytics project sources, data project portfolio\n\n_____________________________________________________________\nSubscribe: https://www.youtube.com/channel/UCmLGJ3VYBcfRaWbP6JLJcpA?sub_confirmation=1\n_____________________________________________________________\nAbout me:\nI  have spent my career focused on all forms of data. I have focused on developing algorithms to detect fraud, reduce patient readmission and redesign insurance provider policy to help reduce the overall cost of healthcare. I have also helped develop analytics for marketing and IT operations in order to optimize limited resources such as employees and budget. I privately consult on data science and engineering problems both solo as well as with a company called Acheron Analytics. I have experience both working hands-on with technical problems as well as helping leadership teams develop strategies to maximize their data.\n\n*I do participate in affiliate programs, if a link has an \"*\" by it, then I may receive a small portion of the proceeds at no extra cost to you.",
+      "summary": "I left Facebook half a decade ago to start consulting in the data infrastructure space.\n\nThose five years started around what was likely the peak of the modern data stack and its eventual tapering off. Now we’ve somehow found ourselves in the Claude Code era (or whatever people will end up calling it in the future).\n\nWhen ChatGPT first came out, I recall trying it. I also poked at Microsoft Copilot and found it amusing as it auto-completed my code.\n\nThen Claude Code came along, and I think that’s when I really started noticing the shift. LLMs went from tools people experimented with to tools teams were relying on every day.\n\nI was getting emails that were two to three paragraphs long from people I was more accustomed to getting 2-3 sentences.\n\nNow we are staring down Claude Dashboards and whatever is coming in 2027. And it’s hard not to wonder what all of this means for data teams.\n\nWhat is the role of a data team in this true modern era? The modern data stack was “disruptive” -ish, but at the end of the day, we were still building pipelines, modeling data, and creating dashboards. Now we’re looking at tools that could fundamentally change how much of that work gets done.\n\nSo what does data team work look like in 2027?\n\nIf your team is looking for help setting up their data stack in 2027, then reach out here - https://calendly.com/ben-codestrap/30min\n\nIf you enjoyed this video, check out some of my other top videos.\n\nCommon Data Pipeline Patterns You’ll See in the Real World - Types Of Data Pipelines You'll Build\nhttps://youtu.be/htAipJ6yYFs\n\nWhat Is BigQuery - Breaking Down What BigQuery Is And Diving Into A Hands On Walkthrough\nhttps://youtu.be/pud-vuNE15g\n\nIf you're looking for help ingesting your data in batch or real time, then you need to check out Estuary - https://bit.ly/4eQC3oQ\n\n\nIf you'd like to read up on my updates about the data field, then you can sign up for our newsletter here.\n\nhttps://seattledataguy.substack.com/​​\n\nOr check out my blog\nhttps://www.theseattledataguy.com/\n\nAnd if you want to support the channel, then you can become a paid member of my newsletter\nhttps://seattledataguy.substack.com/subscribe\n\n\nTags: Data engineering projects, Data engineer project ideas, data project sources, data analytics project sources, data project portfolio\n\n_____________________________________________________________\nSubscribe: https://www.youtube.com/channel/UCmLGJ3VYBcfRaWbP6JLJcpA?sub_confirmation=1\n_____________________________________________________________\nAbout me:\nI  have spent my career focused on all forms of data. I have focused on developing algorithms to detect fraud, reduce patient readmission and redesign insurance provider policy to help reduce the overall cost of healthcare. I have also helped develop analytics for marketing and IT operations in order to optimize limited resources such as employees and budget. I privately consult on data science and engineering problems both solo as well as with a company called Acheron Analytics. I have experience both working hands-on with technical problems as well as helping leadership teams develop strategies to maximize their data.\n\n*I do participate in affiliate programs, if a link has an \"*\" by it, then I may receive a small portion of the proceeds at no extra cost to you.",
       "duration_seconds": null,
       "tags": [
         "dbt",
@@ -313,64 +313,6 @@
         "channel_id": "UCY8mzqqGwl5_bTpBY9qLMAA",
         "video_id": "kcheK9ZPXys",
         "playlist_id": "UUY8mzqqGwl5_bTpBY9qLMAA"
-      }
-    },
-    {
-      "id": "yt:A1tXNTX6dDw",
-      "source_id": "datatalksclub",
-      "source_name": "DataTalksClub",
-      "source_type": "youtube",
-      "category": "big_data_analytics",
-      "tier": 3,
-      "title": "Data Engineering Zoomcamp 2027 Pre-Course Q&A 1",
-      "url": "https://www.youtube.com/watch?v=A1tXNTX6dDw",
-      "published_at": "2026-12-15T11:40:20+00:00",
-      "author": "DataTalksClub ⬛",
-      "summary": "Data Engineering Zoomcamp 2027 Pre-Course Q&A 1\n\nhttps://datatalks.club/events/473/data-engineering-zoomcamp-2027-pre-course-qa-1\n\ndtc-event-ref: dtc-event-bb807903-6f94-4524-afae-b56ae86729af",
-      "duration_seconds": null,
-      "tags": [
-        "zoomcamp",
-        "terraform",
-        "kestra",
-        "dbt",
-        "bigquery",
-        "spark",
-        "kafka",
-        "mlflow",
-        "rag",
-        "pgvector"
-      ],
-      "raw": {
-        "channel_id": "UCDvErgK0j5ur3aLgn6U-LqQ",
-        "video_id": "A1tXNTX6dDw",
-        "playlist_id": "UUDvErgK0j5ur3aLgn6U-LqQ"
-      }
-    },
-    {
-      "id": "yt:-FLjCinQBoQ",
-      "source_id": "advancing_analytics",
-      "source_name": "Advancing Analytics",
-      "source_type": "youtube",
-      "category": "stream_processing",
-      "tier": 3,
-      "title": "Microsoft Ignite: Foundry IQ, Decision 1.1, Knowledge Graphs",
-      "url": "https://www.youtube.com/watch?v=-FLjCinQBoQ",
-      "published_at": "2026-12-15T09:52:50+00:00",
-      "author": "Advancing Analytics",
-      "summary": "Microsoft Ignite lands while Tori is on maternity leave, so Gavi steps in to translate the biggest AI announcements from the Book of News into what actually matters. \n\nThey unpack Microsoft IQ as a new “context layer” spanning Work, Foundry, Web and Fabric, and why that could matter more than whichever LLM is trending this week. \n\nGavi also explains Microsoft Decision 1.1 (a system-1 style decision scoring model), Foundry IQ knowledge graphs and the Retriever 1 model for multi-hop questions, plus what it means to run Foundry models and agents on your own Kubernetes for regulated industries. \n\nAlong the way, they compare Microsoft’s direction with Databricks features like Genie ontology and ZeroOps, and end on Claude’s automated PR reviews and “human on the loop”.\n\n- Microsoft Ignite: https://ignite.microsoft.com\n- Azure AI Foundry: https://azure.microsoft.com/en-gb/products/ai-studio/\n- Azure AI Search: https://azure.microsoft.com/en-gb/products/ai-services/ai-search/\n- Azure Cosmos DB: https://azure.microsoft.com/en-gb/products/cosmos-db/\n- Anthropic Claude: https://www.anthropic.com/claude\n\nFind out more about the Advancing Analytics:\nhttps://www.advancinganalytics.co.uk/ \n\nLearn more about our people:\nGavi Regunath: https://www.linkedin.com/in/gavitaregunath/\nTori Tompkins: https://www.linkedin.com/in/tompkinstori/\n\nIf you enjoyed this episode then please either:\nFollow, rate, and review on Apple Podcasts\nFollow and rate on Spotify\nSubscribe to our YouTube Channel!\n\nChapters:\n\n00:00 Intro  \n01:10 NVIDIA leadership saga  \n03:25 Viral AI video realism  \n05:20 Anthropic IPO implications  \n08:05 Google AI hacking tool  \n10:20 Microsoft Ignite top three  \n13:25 Foundry IQ and Microsoft IQ  \n17:10 Knowledge graphs and Retriever 1  \n22:05 Azure knowledge base options  \n25:05 Azure SRE agent and ops  \n27:05 Microsoft vs Databricks parallels  \n30:30 Claude PR reviews and “human on the loop”  \n34:00 Wrap-up and recommendations ask",
-      "duration_seconds": null,
-      "tags": [
-        "databricks",
-        "delta-live-tables",
-        "structured-streaming",
-        "unity-catalog",
-        "automl",
-        "ganglia"
-      ],
-      "raw": {
-        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
-        "video_id": "-FLjCinQBoQ",
-        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
       }
     }
   ]
