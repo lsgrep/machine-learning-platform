@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-16T01:48:08.917448+00:00",
+  "window": {
+    "since": "2026-12-15T01:48:08.917448+00:00",
+    "until": "2026-12-16T01:48:08.917448+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 6,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 2,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:QZBUQ6tqTuc",
+      "source_id": "redpanda_university",
+      "source_name": "Redpanda University",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 2,
+      "title": "Agentic SQL: Answers From Your Data, Wherever It Lives",
+      "url": "https://www.youtube.com/watch?v=QZBUQ6tqTuc",
+      "published_at": "2026-12-15T20:17:12+00:00",
+      "author": "Redpanda Data",
+      "summary": "Answers to business questions are spread across email, call recordings, CRM notes, streaming topics, Iceberg tables and the SaaS tools teams use every day. Federated queries promised to reach across those systems, but they were built for engineers writing SQL. Now agents are the ones asking, and they need to find data wherever it lives without copying it into yet another warehouse.\n\nIn this episode, Redpanda CTO Tyler Akidau and Redpanda engineers Marcin Grzebieluch and Tomasz Sadura discuss Agentic SQL, a feature of the Agentic Data Plane that lets agents efficiently query and marshal results from across enterprise systems through MCP servers. They explain Natural Language to SQL (NL2SQL) — how a plain-language question becomes a governed query on the back end — why such queries should live inside the governed environment of the Agentic Data Plane, and where it pays off, from zero-ETL analytics and data sovereignty to threat hunting and M&A.",
+      "duration_seconds": null,
+      "tags": [
+        "redpanda",
+        "streaming",
+        "partitioned-queues",
+        "replication"
+      ],
+      "raw": {
+        "channel_id": "UCMrqRNX9Og3wFjuI-qMbKHw",
+        "video_id": "QZBUQ6tqTuc",
+        "playlist_id": "UUMrqRNX9Og3wFjuI-qMbKHw"
+      }
+    },
+    {
+      "id": "yt:FpcKxKtpwEg",
+      "source_id": "datatalksclub",
+      "source_name": "DataTalksClub",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Data Engineering Zoomcamp 2027 Pre-Course Q&A 1",
+      "url": "https://www.youtube.com/watch?v=FpcKxKtpwEg",
+      "published_at": "2026-12-15T19:01:01+00:00",
+      "author": "DataTalksClub ⬛",
+      "summary": "Connect with DataTalks.Club:\n- Join the community - https://datatalks.club/slack.html\n- Subscribe to our Google calendar to have all our events in your calendar - https://calendar.google.com/calendar/r?cid=ZjhxaWRqbnEwamhzY3A4ODA5azFlZ2hzNjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ\n- Check other upcoming events - https://lu.ma/dtc-events\n- GitHub: https://github.com/DataTalksClub\n- LinkedIn - https://www.linkedin.com/company/datatalks-club/ \n- Twitter - https://twitter.com/DataTalksClub \n- Website - https://datatalks.club/ \n\nConnect with Alexey\n- Twitter - https://twitter.com/Al_Grigor \n- Linkedin - https://www.linkedin.com/in/agrigorev/ \n\nCheck our free online courses:\n- ML Engineering course - http://mlzoomcamp.com\n- Data Engineering course - https://github.com/DataTalksClub/data-engineering-zoomcamp\n- MLOps course - https://github.com/DataTalksClub/mlops-zoomcamp \n- LLM course - https://github.com/DataTalksClub/llm-zoomcamp \n- Open-source LLM course: https://github.com/DataTalksClub/open-source-llm-zoomcamp\n- AI Dev Tools course: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp\n\n👉🏼 Read about all our courses in one place - https://datatalks.club/blog/guide-to-free-online-courses-at-datatalks-club.html \n\n👋🏼 Support/inquiries\nIf you want to support our community, use this link - https://github.com/sponsors/alexeygrigorev \n\nIf you’re a company, reach us at alexey@datatalks.club",
+      "duration_seconds": null,
+      "tags": [
+        "zoomcamp",
+        "terraform",
+        "kestra",
+        "dbt",
+        "bigquery",
+        "spark",
+        "kafka",
+        "mlflow",
+        "rag",
+        "pgvector"
+      ],
+      "raw": {
+        "channel_id": "UCDvErgK0j5ur3aLgn6U-LqQ",
+        "video_id": "FpcKxKtpwEg",
+        "playlist_id": "UUDvErgK0j5ur3aLgn6U-LqQ"
+      }
+    },
+    {
+      "id": "yt:KfsqhHB76fg",
+      "source_id": "seattle_data_guy",
+      "source_name": "Seattle Data Guy",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 4,
+      "title": "What’s Going To Matter In 2027 For Data Engineers?",
+      "url": "https://www.youtube.com/watch?v=KfsqhHB76fg",
+      "published_at": "2026-12-15T17:36:11+00:00",
+      "author": "Seattle Data Guy",
+      "summary": "I left Facebook half a decade ago to start consulting in the data infrastructure space.\n\nThose five years started around what was likely the peak of the modern data stack and its eventual tapering off. Now we’ve somehow found ourselves in the Claude Code era (or whatever people will end up calling it in the future).\n\nWhen ChatGPT first came out, I recall trying it. I also poked at Microsoft Copilot and found it amusing as it auto-completed my code.\n\nThen Claude Code came along, and I think that’s when I really started noticing the shift. LLMs went from tools people experimented with to tools teams were relying on every day.\n\nI was getting emails that were two to three paragraphs long from people I was more accustomed to getting 2-3 sentences.\n\nNow we are staring down Claude Dashboards and whatever is coming in 2027. And it’s hard not to wonder what all of this means for data teams.\n\nWhat is the role of a data team in this true modern era? The modern data stack was “disruptive” -ish, but at the end of the day, we were still building pipelines, modeling data, and creating dashboards. Now we’re looking at tools that could fundamentally change how much of that work gets done.\n\nSo what does data team work look like in 2027?\n\nIf you enjoyed this video, check out some of my other top videos.\n\nCommon Data Pipeline Patterns You’ll See in the Real World - Types Of Data Pipelines You'll Build\nhttps://youtu.be/htAipJ6yYFs\n\nWhat Is BigQuery - Breaking Down What BigQuery Is And Diving Into A Hands On Walkthrough\nhttps://youtu.be/pud-vuNE15g\n\nIf you're looking for help ingesting your data in batch or real time, then you need to check out Estuary - https://bit.ly/4eQC3oQ\n\n\nIf you'd like to read up on my updates about the data field, then you can sign up for our newsletter here.\n\nhttps://seattledataguy.substack.com/​​\n\nOr check out my blog\nhttps://www.theseattledataguy.com/\n\nAnd if you want to support the channel, then you can become a paid member of my newsletter\nhttps://seattledataguy.substack.com/subscribe\n\n\nTags: Data engineering projects, Data engineer project ideas, data project sources, data analytics project sources, data project portfolio\n\n_____________________________________________________________\nSubscribe: https://www.youtube.com/channel/UCmLGJ3VYBcfRaWbP6JLJcpA?sub_confirmation=1\n_____________________________________________________________\nAbout me:\nI  have spent my career focused on all forms of data. I have focused on developing algorithms to detect fraud, reduce patient readmission and redesign insurance provider policy to help reduce the overall cost of healthcare. I have also helped develop analytics for marketing and IT operations in order to optimize limited resources such as employees and budget. I privately consult on data science and engineering problems both solo as well as with a company called Acheron Analytics. I have experience both working hands-on with technical problems as well as helping leadership teams develop strategies to maximize their data.\n\n*I do participate in affiliate programs, if a link has an \"*\" by it, then I may receive a small portion of the proceeds at no extra cost to you.",
+      "duration_seconds": null,
+      "tags": [
+        "dbt",
+        "trino",
+        "airflow",
+        "consulting",
+        "career"
+      ],
+      "raw": {
+        "channel_id": "UCmLGJ3VYBcfRaWbP6JLJcpA",
+        "video_id": "KfsqhHB76fg",
+        "playlist_id": "UUmLGJ3VYBcfRaWbP6JLJcpA"
+      }
+    },
+    {
+      "id": "yt:kcheK9ZPXys",
+      "source_id": "andreas_kretz",
+      "source_name": "Andreas Kretz / Plumbers of Data Science",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Why you should switch to Databricks RIGHT NOW",
+      "url": "https://www.youtube.com/watch?v=kcheK9ZPXys",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "author": "Andreas Kretz",
+      "summary": "Databricks just made a handful of changes that remove almost every excuse for not learning it, and most people have no idea they exist. I have a free two-hour course covering all of it. Check it out here: learndataengineering.com/p/free-labs\n#Databricks #DataEngineering #FreeCourse #SQL #ETL #DataPipeline #Spark #LearnToCode #TechSkills #BigData",
+      "duration_seconds": null,
+      "tags": [
+        "aws",
+        "lambda",
+        "sqs",
+        "spark",
+        "architecture-review"
+      ],
+      "raw": {
+        "channel_id": "UCY8mzqqGwl5_bTpBY9qLMAA",
+        "video_id": "kcheK9ZPXys",
+        "playlist_id": "UUY8mzqqGwl5_bTpBY9qLMAA"
+      }
+    },
+    {
+      "id": "yt:A1tXNTX6dDw",
+      "source_id": "datatalksclub",
+      "source_name": "DataTalksClub",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Data Engineering Zoomcamp 2027 Pre-Course Q&A 1",
+      "url": "https://www.youtube.com/watch?v=A1tXNTX6dDw",
+      "published_at": "2026-12-15T11:40:20+00:00",
+      "author": "DataTalksClub ⬛",
+      "summary": "Data Engineering Zoomcamp 2027 Pre-Course Q&A 1\n\nhttps://datatalks.club/events/473/data-engineering-zoomcamp-2027-pre-course-qa-1\n\ndtc-event-ref: dtc-event-bb807903-6f94-4524-afae-b56ae86729af",
+      "duration_seconds": null,
+      "tags": [
+        "zoomcamp",
+        "terraform",
+        "kestra",
+        "dbt",
+        "bigquery",
+        "spark",
+        "kafka",
+        "mlflow",
+        "rag",
+        "pgvector"
+      ],
+      "raw": {
+        "channel_id": "UCDvErgK0j5ur3aLgn6U-LqQ",
+        "video_id": "A1tXNTX6dDw",
+        "playlist_id": "UUDvErgK0j5ur3aLgn6U-LqQ"
+      }
+    },
+    {
+      "id": "yt:-FLjCinQBoQ",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Microsoft Ignite: Foundry IQ, Decision 1.1, Knowledge Graphs",
+      "url": "https://www.youtube.com/watch?v=-FLjCinQBoQ",
+      "published_at": "2026-12-15T09:52:50+00:00",
+      "author": "Advancing Analytics",
+      "summary": "Microsoft Ignite lands while Tori is on maternity leave, so Gavi steps in to translate the biggest AI announcements from the Book of News into what actually matters. \n\nThey unpack Microsoft IQ as a new “context layer” spanning Work, Foundry, Web and Fabric, and why that could matter more than whichever LLM is trending this week. \n\nGavi also explains Microsoft Decision 1.1 (a system-1 style decision scoring model), Foundry IQ knowledge graphs and the Retriever 1 model for multi-hop questions, plus what it means to run Foundry models and agents on your own Kubernetes for regulated industries. \n\nAlong the way, they compare Microsoft’s direction with Databricks features like Genie ontology and ZeroOps, and end on Claude’s automated PR reviews and “human on the loop”.\n\n- Microsoft Ignite: https://ignite.microsoft.com\n- Azure AI Foundry: https://azure.microsoft.com/en-gb/products/ai-studio/\n- Azure AI Search: https://azure.microsoft.com/en-gb/products/ai-services/ai-search/\n- Azure Cosmos DB: https://azure.microsoft.com/en-gb/products/cosmos-db/\n- Anthropic Claude: https://www.anthropic.com/claude\n\nFind out more about the Advancing Analytics:\nhttps://www.advancinganalytics.co.uk/ \n\nLearn more about our people:\nGavi Regunath: https://www.linkedin.com/in/gavitaregunath/\nTori Tompkins: https://www.linkedin.com/in/tompkinstori/\n\nIf you enjoyed this episode then please either:\nFollow, rate, and review on Apple Podcasts\nFollow and rate on Spotify\nSubscribe to our YouTube Channel!\n\nChapters:\n\n00:00 Intro  \n01:10 NVIDIA leadership saga  \n03:25 Viral AI video realism  \n05:20 Anthropic IPO implications  \n08:05 Google AI hacking tool  \n10:20 Microsoft Ignite top three  \n13:25 Foundry IQ and Microsoft IQ  \n17:10 Knowledge graphs and Retriever 1  \n22:05 Azure knowledge base options  \n25:05 Azure SRE agent and ops  \n27:05 Microsoft vs Databricks parallels  \n30:30 Claude PR reviews and “human on the loop”  \n34:00 Wrap-up and recommendations ask",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "-FLjCinQBoQ",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    }
+  ]
+}
