@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-17T12:12:46.160500+00:00",
+  "window": {
+    "since": "2026-12-16T12:12:46.160500+00:00",
+    "until": "2026-12-17T12:12:46.160500+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 2,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:AyBdmYHdJp4",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "What to Expect from Databricks in 2027",
+      "url": "https://www.youtube.com/watch?v=AyBdmYHdJp4",
+      "published_at": "2026-12-17T11:28:28+00:00",
+      "author": "Advancing Analytics",
+      "summary": "Some Databricks changes in 2027 already have dates, and two of them land on 1 February. Others are previews that could change how you build apps, fix failed jobs and govern AI agents.\n\nIn his first video on the channel, Malvik covers the firm dates for Azure Databricks, from Genie billing and runtime end of support to catalog commits. He then works through the previews for apps, failed jobs, migrations, AI agents, marketing and security, with each one's status at the time of recording and where he expects it to be by the end of 2027.\n\nIn this video you'll learn:\n• What changes for Genie billing on 1 February\n• Which runtimes reach end of support in 2027, and why Runtime 18 LTS is the one to move to\n• How Lakehouse//RT, LTAP and Genie App Builder could change the way apps are built on Databricks\n• Where Genie ZeroOps, Genie Migrate, Agent Bricks and Unity Gateway stand\n• What Genie Ontology means for data teams, now that it works with Power BI\n\nChapters:\n00:00 Intro: what to expect from Databricks in 2027\n00:41 Firm dates\n03:04 Runtime 18 LTS, serverless and Runtime 19\n03:39 Lakehouse//RT\n04:33 LTAP\n05:24 Genie App Builder\n05:41 Genie ZeroOps\n06:20 Genie Migrate\n07:07 Agent Bricks\n07:34 Unity Gateway\n08:01 CustomerLake\n08:57 Lakewatch\n09:19 Genie Ontology\n10:45 Wrap-up\n\nFeaturing:\n• Malvik Vaghadia, Principal Data Engineering Consultant, Advancing Analytics: https://www.linkedin.com/in/malvik-vaghadia/ \n\nTechnologies & concepts covered: Azure Databricks, Genie, Databricks Runtime, Unity Catalog, Catalog commits, Lakehouse//RT, LTAP, Genie App Builder, Genie ZeroOps, Genie Migrate, Agent Bricks, Unity Gateway, CustomerLake, Lakewatch, Genie Ontology, Power BI\n\nPlanning your Databricks platform for 2027? Get in touch with Advancing Analytics: https://www.advancinganalytics.co.uk/contact-us \n\n💬 Which of these are you most excited to use in 2027?\n\nAbout Advancing Analytics: Advancing Analytics is a leading Data and AI consultancy helping organisations unlock the full potential of their data through modern platforms, advanced analytics and artificial intelligence. As a strategic Databricks partner, we combine deep technical expertise with innovative accelerators to deliver scalable, production-ready solutions that drive measurable business value.\n\n#Databricks #AzureDatabricks #DataEngineering",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "AyBdmYHdJp4",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    },
+    {
+      "id": "yt:XuLn5eLkdMo",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "He Asked for 100% Test Coverage and Lost His Home Directory",
+      "url": "https://www.youtube.com/watch?v=XuLn5eLkdMo",
+      "published_at": "2026-12-16T23:31:26+00:00",
+      "author": "AAIF Live",
+      "summary": "Demetrios Brinkmann rides in a Waymo with Jesse Vincent of Prime Radiant, the team behind the Superpowers plugin for Claude Code. He asked an AI agent for 100% unit test coverage, and it built \"a test suite for the test suite.\" What could go wrong?\n\n#ClaudeCode #AIAgents #AICoding #Waymo",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "XuLn5eLkdMo",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    }
+  ]
+}
