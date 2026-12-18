@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-18T11:51:30.796189+00:00",
+  "window": {
+    "since": "2026-12-17T11:51:30.796189+00:00",
+    "until": "2026-12-18T11:51:30.796189+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 4,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 2,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:4Nk47VIrBsk",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Do You Really Know How Your Organisation Is Using AI? | Databricks Unity Gateway Insights & Traces",
+      "url": "https://www.youtube.com/watch?v=4Nk47VIrBsk",
+      "published_at": "2026-12-18T11:19:15+00:00",
+      "author": "Advancing Analytics",
+      "summary": "Do you know how your organisation is using AI, and how much it's actually costing you?\n\nAs businesses adopt more AI agents, coding assistants and LLM-powered applications, understanding what's happening across those tools becomes increasingly difficult.\n\nIn this video, Gavi is joined by Sepi to explore how Databricks Unity Gateway's Traces and Insights can help organisations monitor AI activity, understand usage patterns and identify opportunities to reduce unnecessary costs.\n\nThrough a practical demonstration, they explore how to:\n\n- Monitor AI activity: Capture and investigate LLM and MCP calls through unified traces.\n\n- Understand AI usage: See how different teams and applications are using AI, with insights into activity and spending.\n\n- Identify unnecessary costs: Discover where expensive LLMs are being used for simple tasks and how smarter model selection could reduce spending.\n\n- Investigate usage spikes: Use Databricks Genie to analyse trace data and understand unexpected increases in AI consumption.\n\n- Improve AI governance: Gain greater visibility into AI interactions, usage patterns and potential risks.\n\n- Explore AI observability: See how OpenTelemetry-formatted traces support analysis beyond Databricks.\n\nOne particularly interesting finding: in their example, almost 65% of LLM tasks were classified as simple, yet more than half of those were using expensive models!\n\nIt's a useful reminder that better AI governance isn't just about managing risk. It's also about understanding what you're paying for and where you can make improvements.\n\n💬 Are you already using Traces and Insights? Let us know how you're monitoring AI usage and costs.\n\nSubscribe to Advancing Analytics for more practical Databricks tutorials, demonstrations and discussions on data and AI.\n\nChapters:\n00:00 Introduction: The challenge of AI governance and costs\n01:04 Why AI visibility and governance matter\n02:40 Introducing Databricks Unity Gateway Traces\n03:35 Exploring AI usage with Insights\n04:40 Identifying opportunities to reduce AI costs\n05:50 Investigating individual AI traces\n06:21 Analysing LLM usage with Databricks Genie\n07:07 Are expensive models being used for simple tasks?\n08:03 Investigating unexpected AI usage spikes\n08:43 Exploring the Unity Gateway usage dashboard\n09:46 Smart routing and cost optimisation\n10:21 OpenTelemetry and AI observability\n11:16 Final thoughts\n\n#Databricks #UnityGateway #AIGovernance #LLMObservability #AI",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "4Nk47VIrBsk",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    },
+    {
+      "id": "yt:IRO1RnV5l-c",
+      "source_id": "datatalksclub",
+      "source_name": "DataTalksClub",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Hireable With AI #2: How I Build Software with Claude Code and Other Coding Agents",
+      "url": "https://www.youtube.com/watch?v=IRO1RnV5l-c",
+      "published_at": "2026-12-17T21:25:23+00:00",
+      "author": "DataTalksClub ⬛",
+      "summary": "Agentic engineering means using coding agents to do software engineering. Alexey Grigorev uses Claude Code a lot, and he also uses Codex, Antigravity, Grok, the GLM models from Z.ai and OpenCode. He keeps his process independent of the tool, because for web development the models are similar and usage limits can change at any time.\n\nIn the session he shows the process on a family shopping list app. First he brainstorms with ChatGPT: it asks one short question at a time until there is a product specification without technical details. Then he checks the user experience with a mock frontend and fake data. After that he chooses the tech stack, builds the backend and connects it to the frontend. Agents with roles such as product manager, software engineer, tester and on-call engineer come only after the first version works.\n\nIn the Q&A he answers questions about scoping a large project, which subscriptions give the most usage for the money, running agents on a remote machine, what software teams could look like in three years and working with a domain expert.\n\nSession 2 of Hireable With AI, recorded on Monday, 30 November 2026.\nhttps://datatalks.club/academy/\nhttps://datatalks.club/academy/sessions/\n\nConnect with DataTalks.Club:\n- Join the community - https://datatalks.club/slack.html\n- Subscribe to our Google calendar to have all our events in your calendar - https://calendar.google.com/calendar/r?cid=ZjhxaWRqbnEwamhzY3A4ODA5azFlZ2hzNjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ\n- Check other upcoming events - https://lu.ma/dtc-events\n- GitHub: https://github.com/DataTalksClub\n- LinkedIn - https://www.linkedin.com/company/datatalks-club/ \n- Twitter - https://twitter.com/DataTalksClub \n- Website - https://datatalks.club/ \n\nConnect with Alexey\n- Twitter - https://twitter.com/Al_Grigor \n- Linkedin - https://www.linkedin.com/in/agrigorev/ \n\nCheck our free online courses:\n- ML Engineering course - http://mlzoomcamp.com\n- Data Engineering course - https://github.com/DataTalksClub/data-engineering-zoomcamp\n- MLOps course - https://github.com/DataTalksClub/mlops-zoomcamp \n- LLM course - https://github.com/DataTalksClub/llm-zoomcamp \n- Open-source LLM course: https://github.com/DataTalksClub/open-source-llm-zoomcamp\n- AI Dev Tools course: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp\n\n👉🏼 Read about all our courses in one place - https://datatalks.club/blog/guide-to-free-online-courses-at-datatalks-club.html \n\n👋🏼 Support/inquiries\nIf you want to support our community, use this link - https://github.com/sponsors/alexeygrigorev \n\nIf you’re a company, reach us at alexey@datatalks.club",
+      "duration_seconds": null,
+      "tags": [
+        "zoomcamp",
+        "terraform",
+        "kestra",
+        "dbt",
+        "bigquery",
+        "spark",
+        "kafka",
+        "mlflow",
+        "rag",
+        "pgvector"
+      ],
+      "raw": {
+        "channel_id": "UCDvErgK0j5ur3aLgn6U-LqQ",
+        "video_id": "IRO1RnV5l-c",
+        "playlist_id": "UUDvErgK0j5ur3aLgn6U-LqQ"
+      }
+    },
+    {
+      "id": "yt:doSCWwIvGQc",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "How Perplexity Builds Self-Improving Voice Agents | Brooke Hopkins & Brady Murphy",
+      "url": "https://www.youtube.com/watch?v=doSCWwIvGQc",
+      "published_at": "2026-12-17T15:30:18+00:00",
+      "author": "AAIF Live",
+      "summary": "Brooke Hopkins, founder and CEO of Coval, and Brady Murphy, Voice AI Lead at Perplexity, present Self-Improving Voice Agents: How Perplexity Uses Computer and Coval at the Frontier of Voice AI.\n\nRecorded at Voice Agents Forum SF 2026, hosted by the Agentic AI Foundation.\n\nEvent: https://luma.com/voiceagentssf",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "doSCWwIvGQc",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:BOCNe_04smg",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "Running Millions of AI Agents on One Kubernetes Cluster",
+      "url": "https://www.youtube.com/watch?v=BOCNe_04smg",
+      "published_at": "2026-12-17T15:15:17+00:00",
+      "author": "AAIF Live",
+      "summary": "Every AI agent needs keys to do anything useful, and sooner or later every agent leaks them. Christian Posta, VP and Global Field CTO at Solo.io, joins us fresh from his lightning talk on credential shielding to argue for a simple rule: never give an agent a real credential in the first place.\n\nChristian explains credential brokering, the pattern described in the IETF's CB4A draft. The agent gets a dummy key and an identity. A gateway like Agent Gateway checks whether each call is allowed, then swaps in the real token on the way out. We cover how one OAuth flow and a stored refresh token mean the agent doesn't log in again on every call, and why central control over accounts and scopes matters so much to enterprises. There's also a catch nobody can skip: the vault holding all those tokens becomes the keys to the castle.\n\nThen we get into Agent Substrate, the sandbox runtime Solo.io has spent five months building with Google. Christian explains why sitting idle is the most common agent pattern, roughly 80 percent by his count. Substrate snapshots an idle agent's entire memory to disk and frees the pod for agents that are actually working. Every agent gets its own microVM and Linux kernel, and the project is aiming for tens or even hundreds of millions of agents on a single Kubernetes cluster.\n\nDemetrios Brinkmann: https://www.linkedin.com/in/dpbrinkm\nChristian Posta: https://www.linkedin.com/in/ceposta\n\nTimestamps:\n[0:00] Intro\n[1:55] What is credential brokering\n[3:00] Dummy keys and the CB4A paper\n[3:28] The gateway injects the real credential\n[4:50] Trade offs and central governance\n[5:46] No re-login on every call\n[6:40] The vault becomes the target\n[9:05] Agent Substrate and idle agents\n[10:29] Snapshotting idle agents out of pods\n[11:11] MicroVMs and scaling to millions",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "BOCNe_04smg",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    }
+  ]
+}
