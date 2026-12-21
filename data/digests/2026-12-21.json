@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-21T13:57:42.086403+00:00",
+  "window": {
+    "since": "2026-12-20T13:57:42.086403+00:00",
+    "until": "2026-12-21T13:57:42.086403+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 1,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:jvE78a0LSK8",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Agents Are the Cloud's New Users | Agents Across Clouds: AWS, Azure and Databricks - Episode 0",
+      "url": "https://www.youtube.com/watch?v=jvE78a0LSK8",
+      "published_at": "2026-12-21T11:10:29+00:00",
+      "author": "Advancing Analytics",
+      "summary": "AI agents are becoming the cloud's new users. But what does that mean across AWS, Microsoft Azure and Databricks, and how do the three platforms compare?\n\nFollowing AWS re:Invent 2026, Bev and James explore a fundamental shift in cloud computing: platforms are increasingly being designed for autonomous AI agents, not just human users.\n\nFrom identity and access management to data governance, monitoring and interoperability, the rise of agentic AI is changing how organisations need to think about their cloud infrastructure.\n\nIn this introductory episode of Agents Across Clouds: AWS, Azure and Databricks, we explore how the three platforms are approaching this shift, where their capabilities overlap and what it means for organisations building AI agents in production.\n\nBev and James cover:\n\n✅ AI agents as cloud users: Why platforms are rethinking identity, permissions and access management for autonomous agents.\n\n✅ AWS re:Invent announcements: Key developments in agent identity, governance and data integration.\n\n✅ Databricks Unity Catalog: How centralised data governance, permissions and monitoring support enterprise AI agents.\n\n✅ Microsoft Azure and Entra Agent ID: How Microsoft is approaching agent identity and access management.\n\n✅ Multi-cloud AI architectures: Why organisations need to consider interoperability rather than treating cloud platforms as isolated ecosystems.\n\n✅ What's coming next: A new series of technical deep dives comparing AWS, Azure, Databricks and tools including Claude and ChatGPT.\n\nWhat's coming in the series?\n\nIn this series, we'll explore the practical differences between these platforms, looking at where they overlap, where they excel and how to make informed architectural decisions.\n\nExpect technical discussions covering AI agent development, identity and access management, data governance, interoperability, Model Context Protocol (MCP) and getting AI applications into production.\n\nHave a question about AWS, Azure, Databricks or AI agents? Leave it in the comments. We're shaping future episodes around the topics you want us to explore.\n\nSubscribe to Advancing Analytics for weekly discussions on data, AI and the technologies shaping enterprise adoption.\n\nChapters\n\n00:00 Introduction: AWS re:Invent and the new series\n01:28 AI agents are becoming the cloud's users\n03:15 Agent identity, permissions and governance\n05:02 AWS announcements and Databricks capabilities\n05:49 Introducing the AWS, Azure and Databricks deep dives\n07:29 How the three platforms approach AI differently\n08:37 Why most organisations inherit their cloud infrastructure\n10:22 Making practical AI architecture decisions\n11:00 Open standards, MCP and interoperability\n11:32 What's coming next\n11:40 A Christmas catch-up with Bev and James\n13:19 What's coming in 2027 and your questions\n\nAbout Advancing Analytics\n\nAdvancing Analytics is a specialist data and AI consultancy helping organisations turn complex data challenges into real business outcomes. As a Databricks partner, we combine deep technical expertise with hands-on delivery to help businesses build, deploy and scale data and AI solutions that work in the real world.\n\nRelevant topics\n\nAWS vs Azure vs Databricks, AI agents, agentic AI, AWS re:Invent 2026, Microsoft Azure, Azure Databricks, Databricks Unity Catalog, Microsoft Entra Agent ID, AI governance, multi-cloud architecture, enterprise AI, Model Context Protocol (MCP).\n\n#Databricks #AWS #MicrosoftAzure",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "jvE78a0LSK8",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    }
+  ]
+}
