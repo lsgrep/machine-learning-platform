@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-22T13:18:45.783041+00:00",
+  "window": {
+    "since": "2026-12-21T13:18:45.783041+00:00",
+    "until": "2026-12-22T13:18:45.783041+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 3,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 2,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:9pAypcBRUeI",
+      "source_id": "advancing_analytics",
+      "source_name": "Advancing Analytics",
+      "source_type": "youtube",
+      "category": "stream_processing",
+      "tier": 3,
+      "title": "Do You Really Need Databricks Unity Gateway? | Talk Me Out of It",
+      "url": "https://www.youtube.com/watch?v=9pAypcBRUeI",
+      "published_at": "2026-12-22T13:06:09+00:00",
+      "author": "Advancing Analytics",
+      "summary": "Do you really need Databricks Unity Gateway, or is it just another layer of AI governance?\n\nAs organisations scale their use of AI agents, coding assistants and large language models (LLMs), controlling costs, maintaining security and avoiding vendor lock-in are becoming increasingly difficult.\n\nBut is another AI gateway really the answer?\n\nIn a new format called Talk Me Out of It, Gavi takes on the role of a sceptical CIO, challenging Amit, Global Head of AI & Product GTM at  Databricks to justify why organisations should consider Unity Gateway.\n\nFrom AI governance and smart routing to managing coding agents and controlling AI spend, Amit tackles the questions that enterprise technology leaders are asking.\n\nIn this video, we explore:\n\n✅ Databricks Unity Gateway vs cloud-native alternatives: How does it compare with AWS Bedrock and Azure AI services?\n✅ AI agent governance: Can Unity Gateway help govern tools such as Claude Code, Codex and other coding agents?\n✅ AI cost optimisation: How can smart routing reduce unnecessary model spending?\n✅ Vendor lock-in: Does consolidating AI governance in Databricks increase dependency or provide greater flexibility?\n✅ Security and compliance: How can organisations manage access, protect sensitive data and maintain audit trails?\n✅ Shadow AI: Why should organisations introduce governance before AI adoption scales?\n✅ AI ROI: How can Unity Gateway Insights, MLflow tracing and Databricks Genie help organisations understand and optimise AI spending?\n\nAmit also shares how Databricks identified approximately $1.2 million in annual waste, alongside the potential for smart routing to reduce certain AI costs by up to 50%.\n\nWhether you're a CIO, CTO, AI engineer or data platform leader, this conversation explores the practical considerations behind governing enterprise AI without unnecessarily slowing innovation.\n\nChapters:\n\n00:00 Introduction: Talk Me Out of It\n01:09 The challenge: Convince a sceptical CIO\n01:53 Unity Gateway vs AWS Bedrock and Azure AI\n04:26 Governing coding agents and AI tools\n06:35 Why govern AI when you're still running pilots?\n08:28 Does AI governance slow developers down?\n10:14 Databricks Unity Gateway and vendor lock-in\n12:03 Security, compliance and approval challenges\n13:34 Why you shouldn't wait to introduce AI governance\n15:41 Proving the ROI of AI governance\n17:39 Smart routing, tracing and cost optimisation\n19:26 How much does Unity Gateway cost?\n20:03 Final thoughts: Choice, cost and control\n21:17 Key takeaways and closing thoughts\n\nAbout Advancing Analytics\n\nAdvancing Analytics is a specialist data and AI consultancy helping organisations turn ambitious ideas into production-ready solutions. We're a Gold Databricks Partners, and Databricks Ventures Portfolio Company.\n\nWe combine deep technical expertise with practical delivery experience to help businesses build, deploy and scale data and AI solutions that deliver real value.\n\n🌐 https://www.advancinganalytics.co.uk\n\nAre you already using Databricks Unity Gateway? What's your biggest challenge when it comes to governing AI agents and managing AI costs?\n\nLet us know in the comments.\n\nSubscribe for more practical conversations about Databricks, AI engineering, data platforms and enterprise AI.\n\n#databricks  #UnityGateway #aigovernance  #aiagents  #generativeai",
+      "duration_seconds": null,
+      "tags": [
+        "databricks",
+        "delta-live-tables",
+        "structured-streaming",
+        "unity-catalog",
+        "automl",
+        "ganglia"
+      ],
+      "raw": {
+        "channel_id": "UCmRI-X6XoeH2dQE4BShRU9Q",
+        "video_id": "9pAypcBRUeI",
+        "playlist_id": "UUmRI-X6XoeH2dQE4BShRU9Q"
+      }
+    },
+    {
+      "id": "yt:BpkjxcSX3vc",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "He Accidentally Beat Anthropic",
+      "url": "https://www.youtube.com/watch?v=BpkjxcSX3vc",
+      "published_at": "2026-12-21T23:38:05+00:00",
+      "author": "AAIF Live",
+      "summary": "Demetrios Brinkmann rides in a Waymo with Jesse Vincent, creator of Superpowers. He built a skill system for Claude Code without knowing Anthropic was working on one too. Then they sent him their draft docs. What did he tell them to change?\n\n#ClaudeCode #ClaudeSkills #Superpowers #AIAgents #AICoding #Waymo",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "BpkjxcSX3vc",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    },
+    {
+      "id": "yt:a_XA-hE48II",
+      "source_id": "mlops_community",
+      "source_name": "MLOps Community",
+      "source_type": "youtube",
+      "category": "mlops_feature_stores",
+      "tier": 2,
+      "title": "Your Coding Agent Still Needs You Every Third Turn",
+      "url": "https://www.youtube.com/watch?v=a_XA-hE48II",
+      "published_at": "2026-12-21T16:00:08+00:00",
+      "author": "AAIF Live",
+      "summary": "Every agent run starts with a task and ends with an output. What happens in between gets thrown away: the judgment calls, the dead ends, the reasons one approach beat another. In this episode, Sean Kenny argues that this lost middle is why we still have to step in every few turns and tell our coding agents \"no, we've always done it like this.\"\n\nSean pushes back on the easy fixes. Rules files, hooks, skills, and a Slack integration only scratch the surface. And once context is clean and verified, finding it is the easy part. The hard part is deciding what to store in the first place and keeping it true. He explains why making agents dig through their own past sessions is a wasteful crutch that breaks across teammates and harnesses. In his view, supplying the right context should be the harness's job, so the agent can focus on the work.\n\nThen the conversation gets bolder. If Sean were building an autonomous agent team, he'd leave Google Drive and Confluence to the humans, because there's no way to verify which parts are still true, and he reckons 50 to 80 percent of it is rubbish. He'd build on a verified record of what the agents actually did instead. We cover why a team can't run on two sources of truth, and what it would take to point a swarm of agents at a company's biggest bottleneck. We also get into why handing over that much autonomy looks less like jumping off a cliff and more like how executives already run organizations they can't see in full.\n\nDemetrios Brinkmann: https://www.linkedin.com/in/dpbrinkm\nSean Kenny: https://www.linkedin.com/in/sean-kenny-54627116a\n\nTimestamps:\n[0:00] Cold open\n[1:14] Autonomy through context\n[2:37] The lost middle of every agent run\n[3:19] Can rules hooks or skills fix it\n[4:12] Why there is no easy fix\n[4:40] Storage not retrieval\n[5:36] Curated traces vs replaying sessions\n[7:45] One source of truth for agent teams\n[8:18] Pointing a swarm at a bottleneck\n[9:02] All in on agents without a safety net",
+      "duration_seconds": null,
+      "tags": [
+        "mlops",
+        "agents",
+        "tool-calling",
+        "model-context-protocol",
+        "durable-execution",
+        "temporal",
+        "context-engineering"
+      ],
+      "raw": {
+        "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
+        "video_id": "a_XA-hE48II",
+        "playlist_id": "UUG6qpjVnBTTT8wLGBygANOQ"
+      }
+    }
+  ]
+}
