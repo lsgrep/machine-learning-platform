@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-26T12:14:59.535540+00:00",
+  "window": {
+    "since": "2026-12-25T12:14:59.535540+00:00",
+    "until": "2026-12-26T12:14:59.535540+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 2,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:uRrJxFiomIg",
+      "source_id": "andreas_kretz",
+      "source_name": "Andreas Kretz / Plumbers of Data Science",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "The cycle of a developer's existential crisis",
+      "url": "https://www.youtube.com/watch?v=uRrJxFiomIg",
+      "published_at": "2026-12-25T17:30:34+00:00",
+      "author": "Andreas Kretz",
+      "summary": "Years of grinding through the basics, Linux, Docker, AWS, Kubernetes, and then AI came along and suddenly everybody said we don't need all that anymore. A bit annoying, right? Can you relate to this?\n#DeveloperLife #DataEngineering #AI #TechHumor #SoftwareDeveloper #Claude #ChatGPT #TechCareers",
+      "duration_seconds": null,
+      "tags": [
+        "aws",
+        "lambda",
+        "sqs",
+        "spark",
+        "architecture-review"
+      ],
+      "raw": {
+        "channel_id": "UCY8mzqqGwl5_bTpBY9qLMAA",
+        "video_id": "uRrJxFiomIg",
+        "playlist_id": "UUY8mzqqGwl5_bTpBY9qLMAA"
+      }
+    },
+    {
+      "id": "yt:jqD4BjmndAU",
+      "source_id": "codebasics",
+      "source_name": "Codebasics",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "Databricks Genie Tutorial For Beginners",
+      "url": "https://www.youtube.com/watch?v=jqD4BjmndAU",
+      "published_at": "2026-12-25T13:19:34+00:00",
+      "author": "codebasics",
+      "summary": "In this video, we will learn Databricks genie code and Genie agent by building end to end project. We will go over necessary concepts and build things step by step using Databricks free edition. Whether you are a Data Analyst, Data Engineer, AI Engineer or business user, knowing about these new features in Databricks can be helpful because all these roles are merging into a common role called full stack AI and data builder. And for that, knowing how to create data pipeline, hook it up to AI tools to generate insights and strategy decisions can be a skill for your career. \n\nResources: https://codebasics.io/resources/databricks-genie-tutorial-for-beginners\n\nTry Databricks Free Edition: https://bit.ly/4nK0NTN\n\nCheckout our LIVE Data Engineering Cohort: https://resources.codebasics.io/ai-de-c1-yt\n\n⭐️ Timestamps ⭐️\n0:00 What We'll Build with Databricks Genie\n1:04 The Problem: Meet AtliQ Air\n3:08 Architecture: Traditional Pipeline vs Genie Agent\n6:11 Exploring the Raw Data\n7:23 Databricks Free Edition & Genie Overview\n8:18 Setting Up the Catalog, Schemas & Volume\n10:02 Building the Pipeline with Genie Code\n13:33 Running & Verifying the Bronze and Silver Tables\n16:23 Creating the Genie Agent\n17:36 Testing the Untrained Agent\n19:57 What Are Genie Benchmarks?\n22:43 First Benchmark Run: 3/10\n28:48 Teaching the Agent: Descriptions & Synonyms\n32:16 Hiding PII Columns from the Agent\n33:13 Adding Joins, Measures, Filters & Fields\n38:00 Writing Instructions for the Agent\n40:24 Creating a Metric View\n45:26 Retesting & Fixing the Agent: 3/10 to 9/10\n57:31 Sharing the Agent with Your Team\n1:01:47 Securing Revenue Data with Column Masking\n1:07:45 Recap & Your Practice Task\n1:09:20 Genie One: One Place for All Your Agents\n\n\nDo you want to learn technology from me? Check https://codebasics.io/?utm_source=description&utm_medium=yt&utm_campaign=description&utm_id=description for my affordable video courses.\n\nNeed help building AI, data solutions? My company https://www.atliq.com/ can help. Click on the Contact button on that website.\n\n🎥 Codebasics Hindi channel: https://www.youtube.com/channel/UCTmFBhuhMibVoSfYom1uXEg\n\n#️⃣ Social Media #️⃣\n\n\n🧑‍🤝‍🧑 Discord for Community Support:  https://discord.gg/r42Kbuk\n🏫 Skool Community for Support & Networking - https://resources.codebasics.io/6J8mXg\n📸 Codebasics' Instagram: https://www.instagram.com/codebasicshub/\n📝 Codebasics' Linkedin :  https://www.linkedin.com/company/codebasics/\n📱 Dhaval's X handle : https://x.com/dpcodebasics\n\n------\n\n📝 Dhaval's Linkedin : https://www.linkedin.com/in/dhavalsays/\n📝 Hem's Linkedin: https://www.linkedin.com/in/hemvad/\n\n📽️ Hem's Instagram for daily tips: https://www.instagram.com/hemvadivel/\n📸 Dhaval's Personal Instagram: https://www.instagram.com/dhavalcodebasics\n\n🔗 Patreon: https://www.patreon.com/codebasics?fan_landing=true",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark",
+        "data-warehouse"
+      ],
+      "raw": {
+        "channel_id": "UCh9nVJoWXmFb7sLApWGcLPQ",
+        "video_id": "jqD4BjmndAU",
+        "playlist_id": "UUh9nVJoWXmFb7sLApWGcLPQ"
+      }
+    }
+  ]
+}
