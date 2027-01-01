@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "generated_at": "2027-01-01T14:19:39.369892+00:00",
+  "window": {
+    "since": "2026-12-31T14:19:39.369892+00:00",
+    "until": "2027-01-01T14:19:39.369892+00:00",
+    "spec": "24h"
+  },
+  "source_count": 34,
+  "item_count": 2,
+  "categories": [
+    {
+      "id": "mlops_feature_stores",
+      "label": "Enterprise ML Platforms & Feature Stores"
+    },
+    {
+      "id": "stream_processing",
+      "label": "Stream Processing, Event Brokerage & Real-Time"
+    },
+    {
+      "id": "db_internals",
+      "label": "Database Internals, Storage Engines & Consensus"
+    },
+    {
+      "id": "big_data_analytics",
+      "label": "Big Data Systems, Analytics Engineering & Foundations"
+    },
+    {
+      "id": "career_interview",
+      "label": "Career Development & Interview Strategy"
+    },
+    {
+      "id": "cs_foundations",
+      "label": "CS Foundations, Visualization & Productivity"
+    }
+  ],
+  "sources_status": [
+    {
+      "source_id": "mlops_community",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "tecton",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hopsworks",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "iquantconsult",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent_developer",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "confluent",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "decodable",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "advancing_analytics",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "redpanda_university",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "cmu_db_group",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "martin_kleppmann",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "geek_narrator",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "hussein_nasser",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "brent_ozar",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "erik_darling",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "practically_perfect_plsql",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "devmastersdb",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theoretical_cs",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "datatalksclub",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "data_with_zach",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "seattle_data_guy",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "andreas_kretz",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "darshil_parmar",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "elearning_bridge",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "mehdio",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "codebasics",
+      "items": 1,
+      "error": null
+    },
+    {
+      "source_id": "data_with_baara",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "karolina_sowinska",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "nullqueries",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "bytebytego",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "jon_gjengset",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "theprimeagen",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "reducible",
+      "items": 0,
+      "error": null
+    },
+    {
+      "source_id": "three_blue_one_brown",
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "yt:TRCG8FNV7pE",
+      "source_id": "codebasics",
+      "source_name": "Codebasics",
+      "source_type": "youtube",
+      "category": "big_data_analytics",
+      "tier": 3,
+      "title": "AI Enabled Data Engineer Roadmap",
+      "url": "https://www.youtube.com/watch?v=TRCG8FNV7pE",
+      "published_at": "2027-01-01T12:30:13+00:00",
+      "author": "codebasics",
+      "summary": "Check out ElevenAgents: https://go.11.ai/4k64pnj\n\nIn this Data Engineer Roadmap 2027 video, you will learn how to become an AI-enabled data engineer step by step, using free learning resources. We pulled the latest 1,000 data engineering jobs and extracted the skills companies ask for: SQL is in 76% of them, PySpark in 70%, and AI skills in 34%.\n\nOne fixed list doesn't work for everyone anymore, so we built a mission map. It adjusts to your background, your skill level and the hours you can spend every week, and takes you through 4 real projects. Harun, a data engineer with 10+ years of experience, walks you through it week by week.\n\nResources: https://codebasics.io/resources/ai-enabled-data-engineering-roadmap-2027\n\nOur LIVE AI Data Engineering Bootcamp starts on 9th Jan: https://resources.codebasics.io/ai-de-c1-yt\n\nThe 4 projects you will build:\n1. Batch Pipeline: Python, SQL, Postgres and a star schema\n2. Lakehouse: Databricks, PySpark and Delta Lake\n3. Production Pipeline: dbt, Airflow, tests, CI/CD and alerts\n4. AI-Ready Data: semantic layer, embeddings and Databricks Genie\n\nMeet Harun: https://www.linkedin.com/in/harunraseed/\nSee how Harun uses AI in his daily work: https://www.youtube.com/watch?v=4xUdRSf5Vs0\n\n\n⭐️ Timestamps ⭐️\n\n0:00 Intro\n0:53 Is AI replacing data engineers?\n1:37 Meet Haroon, Senior Data Engineer\n2:22 Customize the roadmap to your background\n3:55 How to use the map: SQL example\n6:46 Choose your target company and industry\n9:01 Week 1\n9:59 Week 2\n11:55 Week 3\n13:32 Mission 1\n18:11 Spark and Databricks explained simply\n19:38 Mission 2\n22:32 What actually breaks in production?\n23:19 dbt and Airflow basics\n24:08 Mission 3\n26:28 How data engineers use AI\n27:22 Week 11\n29:02 Mission 4\n31:42 How to get hired as a data engineer\n34:12 Track your progress in Excel\n36:08 AI tutor and interview practice\n37:27 4-step framework to follow this roadmap\n\n\nDo you want to learn technology from me? Check https://codebasics.io/?utm_source=description&utm_medium=yt&utm_campaign=description&utm_id=description for my affordable video courses.\n\nNeed help building AI, data solutions? My company https://www.atliq.com/ can help. Click on the Contact button on that website.\n\n🎥 Codebasics Hindi channel: https://www.youtube.com/channel/UCTmFBhuhMibVoSfYom1uXEg\n\n#️⃣ Social Media #️⃣\n\n\n🧑‍🤝‍🧑 Discord for Community Support:  https://discord.gg/r42Kbuk\n🏫 Skool Community for Support & Networking - https://resources.codebasics.io/6J8mXg\n📸 Codebasics' Instagram: https://www.instagram.com/codebasicshub/\n📝 Codebasics' Linkedin :  https://www.linkedin.com/company/codebasics/\n📱 Dhaval's X handle : https://x.com/dpcodebasics\n\n------\n\n📝 Dhaval's Linkedin : https://www.linkedin.com/in/dhavalsays/\n📝 Hem's Linkedin: https://www.linkedin.com/in/hemvad/\n\n📽️ Hem's Instagram for daily tips: https://www.instagram.com/hemvadivel/\n📸 Dhaval's Personal Instagram: https://www.instagram.com/dhavalcodebasics\n\n🔗 Patreon: https://www.patreon.com/codebasics?fan_landing=true",
+      "duration_seconds": null,
+      "tags": [
+        "snowflake",
+        "databricks",
+        "pyspark",
+        "data-warehouse"
+      ],
+      "raw": {
+        "channel_id": "UCh9nVJoWXmFb7sLApWGcLPQ",
+        "video_id": "TRCG8FNV7pE",
+        "playlist_id": "UUh9nVJoWXmFb7sLApWGcLPQ"
+      }
+    },
+    {
+      "id": "yt:CkkQDcnP6Vk",
+      "source_id": "brent_ozar",
+      "source_name": "Brent Ozar Unlimited",
+      "source_type": "youtube",
+      "category": "db_internals",
+      "tier": 2,
+      "title": "19. We're interested in getting better at SQL Server performance tuning as a team. Would you…",
+      "url": "https://www.youtube.com/watch?v=CkkQDcnP6Vk",
+      "published_at": "2026-12-31T16:30:21+00:00",
+      "author": "Brent Ozar Unlimited",
+      "summary": "19. We're interested in getting better at SQL Server performance tuning as a team. Would you recommend sending everybody to your training classes, hiring you to look at our servers, or some combination of the two?\n\nGot a question? https://www.brentozar.com/ask/\n\n#DBA #Database",
+      "duration_seconds": null,
+      "tags": [
+        "execution-plans",
+        "index-tuning",
+        "performance"
+      ],
+      "raw": {
+        "channel_id": "UC5B27ZdPle33KaQqsisR3mQ",
+        "video_id": "CkkQDcnP6Vk",
+        "playlist_id": "UU5B27ZdPle33KaQqsisR3mQ"
+      }
+    }
+  ]
+}
